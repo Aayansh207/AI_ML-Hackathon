@@ -1,0 +1,50 @@
+{
+  "selected": {
+    "incidents": 4,
+    "contradiction_incidents": 2,
+    "estimated_excess_kwh": 0.4023379999962331,
+    "estimated_cost_sgd": 0.1208221013988688,
+    "estimated_co2_kg": 0.16254455199847817,
+    "tariff_sgd": 0.3003,
+    "emission_factor": 0.404,
+    "cost_carbon_sources": {
+      "tariff": "SP Group regulated tariff Q4 2025 (S$0.3003/kWh incl. 9% GST)",
+      "emission_factor": "EMA Singapore Energy Statistics 2025 Grid Emission Factor (0.404 kg CO2e/kWh)"
+    },
+    "occupied_action_intervals": 0,
+    "occupied_incidents": 0,
+    "action_intervals": 23,
+    "recorded_kwh": 150.4104442523836,
+    "official_predicted_waste_kwh": 18.0789421428185,
+    "waste_share_percent": 12.019738544540598,
+    "policy_simulated_savings_kwh": 0.4023379999962331,
+    "fixed_schedule_simulated_savings_kwh": 19.121048999963246,
+    "fixed_schedule_occupied_intervals": 51,
+    "measured_savings_kwh": null,
+    "simulation_assumption": "All flagged above-standby electrical energy avoided after decision; thermal chilled water excluded; no actuation or rebound model; not measured savings."
+  },
+  "naive": {
+    "incidents": 48,
+    "contradiction_incidents": 2,
+    "estimated_excess_kwh": 18.0789421428185,
+    "estimated_cost_sgd": 5.429106325488396,
+    "estimated_co2_kg": 7.303892625698675,
+    "tariff_sgd": 0.3003,
+    "emission_factor": 0.404,
+    "cost_carbon_sources": {
+      "tariff": "SP Group regulated tariff Q4 2025 (S$0.3003/kWh incl. 9% GST)",
+      "emission_factor": "EMA Singapore Energy Statistics 2025 Grid Emission Factor (0.404 kg CO2e/kWh)"
+    },
+    "occupied_action_intervals": 5,
+    "occupied_incidents": 3,
+    "action_intervals": 92,
+    "recorded_kwh": 150.4104442523836,
+    "official_predicted_waste_kwh": 18.0789421428185,
+    "waste_share_percent": 12.019738544540598,
+    "policy_simulated_savings_kwh": 18.0789421428185,
+    "fixed_schedule_simulated_savings_kwh": 19.121048999963246,
+    "fixed_schedule_occupied_intervals": 51,
+    "measured_savings_kwh": null,
+    "simulation_assumption": "All flagged above-standby electrical energy avoided after decision; thermal chilled water excluded; no actuation or rebound model; not measured savings."
+  }
+}

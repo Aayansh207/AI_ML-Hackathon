@@ -1,0 +1,87 @@
+{
+  "1": {
+    "lighting_energy": {
+      "kwh_per_interval": 0.0097700000005716,
+      "observations": 576,
+      "fallback": null
+    },
+    "ceiling_fan_energy": {
+      "kwh_per_interval": 0.0048820000001796,
+      "observations": 576,
+      "fallback": null
+    },
+    "plug_load_energy": {
+      "kwh_per_interval": 0.0374400000000605,
+      "observations": 576,
+      "fallback": null
+    }
+  },
+  "2": {
+    "lighting_energy": {
+      "kwh_per_interval": 0.0041860000001179,
+      "observations": 576,
+      "fallback": null
+    },
+    "ceiling_fan_energy": {
+      "kwh_per_interval": 0.0020919999999478,
+      "observations": 576,
+      "fallback": null
+    },
+    "plug_load_energy": {
+      "kwh_per_interval": 0.0160440000008748,
+      "observations": 576,
+      "fallback": null
+    }
+  },
+  "3": {
+    "lighting_energy": {
+      "kwh_per_interval": 0.0011595999999371,
+      "observations": 576,
+      "fallback": null
+    },
+    "ceiling_fan_energy": {
+      "kwh_per_interval": 0.002929999999651,
+      "observations": 576,
+      "fallback": null
+    },
+    "plug_load_energy": {
+      "kwh_per_interval": 0.046875,
+      "observations": 576,
+      "fallback": null
+    }
+  },
+  "4": {
+    "lighting_energy": {
+      "kwh_per_interval": 0.0,
+      "observations": 517,
+      "fallback": null
+    },
+    "ceiling_fan_energy": {
+      "kwh_per_interval": 0.0,
+      "observations": 517,
+      "fallback": null
+    },
+    "plug_load_energy": {
+      "kwh_per_interval": 0.0,
+      "observations": 517,
+      "fallback": null
+    }
+  },
+  "5": {
+    "lighting_energy": {
+      "kwh_per_interval": 0.0,
+      "observations": 576,
+      "fallback": null
+    },
+    "ceiling_fan_energy": {
+      "kwh_per_interval": 0.0,
+      "observations": 576,
+      "fallback": null
+    },
+    "plug_load_energy": {
+      "kwh_per_interval": 0.0166019999996933,
+      "observations": 576,
+      "fallback": null
+    }
+  }
+}

@@ -1,0 +1,602 @@
+{
+  "note": "M_env and M_full TreeSHAP attributions are kept strictly separate and are not summed across stages. Reflects model sensitivity, not causal proof.",
+  "env_family": "catboost",
+  "full_family": "catboost",
+  "env_global_shap": [
+    {
+      "feature": "hour",
+      "mean_abs_shap": 1.0736662738682388
+    },
+    {
+      "feature": "hour_sin",
+      "mean_abs_shap": 0.8597519468382949
+    },
+    {
+      "feature": "temp_setpoint",
+      "mean_abs_shap": 0.3652168352172796
+    },
+    {
+      "feature": "wifi_pastmax_15m",
+      "mean_abs_shap": 0.36056041942235384
+    },
+    {
+      "feature": "supply_air_temperature",
+      "mean_abs_shap": 0.35942320843173825
+    },
+    {
+      "feature": "hour_cos",
+      "mean_abs_shap": 0.32453198873120376
+    },
+    {
+      "feature": "indoor_relative_humidity",
+      "mean_abs_shap": 0.28839025296085014
+    },
+    {
+      "feature": "cooling_coil_valve_position",
+      "mean_abs_shap": 0.2673837327318002
+    },
+    {
+      "feature": "indoor_co2",
+      "mean_abs_shap": 0.2589199863331218
+    },
+    {
+      "feature": "delta_t_supply",
+      "mean_abs_shap": 0.22925840500367461
+    },
+    {
+      "feature": "supply_air_humidity",
+      "mean_abs_shap": 0.22627023464934568
+    },
+    {
+      "feature": "wifi_per_seat",
+      "mean_abs_shap": 0.22367173417969613
+    },
+    {
+      "feature": "sound_pastmax_15m",
+      "mean_abs_shap": 0.22128566619766762
+    },
+    {
+      "feature": "ahu_fan_energy",
+      "mean_abs_shap": 0.22031989113458922
+    },
+    {
+      "feature": "weekday",
+      "mean_abs_shap": 0.21123252847782673
+    }
+  ],
+  "full_global_shap": [
+    {
+      "feature": "logit_p_env",
+      "mean_abs_shap": 0.7893652966459557
+    },
+    {
+      "feature": "p_env",
+      "mean_abs_shap": 0.7603535229495221
+    },
+    {
+      "feature": "light_abs_delta_15m",
+      "mean_abs_shap": 0.5583447078753914
+    },
+    {
+      "feature": "hour",
+      "mean_abs_shap": 0.4166746501553222
+    },
+    {
+      "feature": "supply_air_humidity",
+      "mean_abs_shap": 0.4044713131327599
+    },
+    {
+      "feature": "hour_sin",
+      "mean_abs_shap": 0.372915633107583
+    },
+    {
+      "feature": "indoor_co2",
+      "mean_abs_shap": 0.25236384617233126
+    },
+    {
+      "feature": "hour_cos",
+      "mean_abs_shap": 0.23930874575196365
+    },
+    {
+      "feature": "light_on_but_quiet",
+      "mean_abs_shap": 0.20166164205413917
+    },
+    {
+      "feature": "wifi_pastmax_15m",
+      "mean_abs_shap": 0.19470524286477126
+    },
+    {
+      "feature": "fan_per_m2",
+      "mean_abs_shap": 0.1713602527373356
+    },
+    {
+      "feature": "sound_ewma_contrast",
+      "mean_abs_shap": 0.15483969493603444
+    },
+    {
+      "feature": "lighting_per_m2",
+      "mean_abs_shap": 0.14778838459779414
+    },
+    {
+      "feature": "cooling_coil_valve_position",
+      "mean_abs_shap": 0.14593809525384635
+    },
+    {
+      "feature": "indoor_relative_humidity",
+      "mean_abs_shap": 0.14304970558934643
+    }
+  ],
+  "env_per_room_shap": {
+    "1": [
+      {
+        "feature": "hour",
+        "mean_abs_shap": 1.2167528553441913
+      },
+      {
+        "feature": "hour_sin",
+        "mean_abs_shap": 0.8693377355222275
+      },
+      {
+        "feature": "temp_setpoint",
+        "mean_abs_shap": 0.6220412650644649
+      },
+      {
+        "feature": "supply_air_temperature",
+        "mean_abs_shap": 0.43165904474617744
+      },
+      {
+        "feature": "wifi_pastmax_15m",
+        "mean_abs_shap": 0.3973119055019388
+      },
+      {
+        "feature": "hour_cos",
+        "mean_abs_shap": 0.3242674154218863
+      }
+    ],
+    "2": [
+      {
+        "feature": "hour",
+        "mean_abs_shap": 1.2402864446967266
+      },
+      {
+        "feature": "hour_sin",
+        "mean_abs_shap": 0.9404843252001436
+      },
+      {
+        "feature": "temp_setpoint",
+        "mean_abs_shap": 0.6166020658685053
+      },
+      {
+        "feature": "supply_air_temperature",
+        "mean_abs_shap": 0.47829680653745155
+      },
+      {
+        "feature": "wifi_pastmax_15m",
+        "mean_abs_shap": 0.41204004209105366
+      },
+      {
+        "feature": "indoor_relative_humidity",
+        "mean_abs_shap": 0.3675624885491132
+      }
+    ],
+    "3": [
+      {
+        "feature": "hour",
+        "mean_abs_shap": 0.8796149657242478
+      },
+      {
+        "feature": "hour_sin",
+        "mean_abs_shap": 0.6572075531029694
+      },
+      {
+        "feature": "hour_cos",
+        "mean_abs_shap": 0.39615013561847523
+      },
+      {
+        "feature": "wifi_pastmax_15m",
+        "mean_abs_shap": 0.39525823803571314
+      },
+      {
+        "feature": "ahu_fan_energy",
+        "mean_abs_shap": 0.3255598507437454
+      },
+      {
+        "feature": "cooling_coil_valve_position",
+        "mean_abs_shap": 0.322322888756717
+      }
+    ],
+    "4": [
+      {
+        "feature": "hour",
+        "mean_abs_shap": 1.0283545101620537
+      },
+      {
+        "feature": "hour_sin",
+        "mean_abs_shap": 0.9674960127399174
+      },
+      {
+        "feature": "supply_air_humidity",
+        "mean_abs_shap": 0.405647967779308
+      },
+      {
+        "feature": "indoor_relative_humidity",
+        "mean_abs_shap": 0.39180584422216946
+      },
+      {
+        "feature": "supply_air_temperature",
+        "mean_abs_shap": 0.3185078737223644
+      },
+      {
+        "feature": "sound_pastmax_15m",
+        "mean_abs_shap": 0.2933699954143274
+      }
+    ],
+    "5": [
+      {
+        "feature": "hour",
+        "mean_abs_shap": 1.003322593413968
+      },
+      {
+        "feature": "hour_sin",
+        "mean_abs_shap": 0.8642341076262183
+      },
+      {
+        "feature": "wifi_pastmax_15m",
+        "mean_abs_shap": 0.4937903281377656
+      },
+      {
+        "feature": "indoor_co2",
+        "mean_abs_shap": 0.4461640535362188
+      },
+      {
+        "feature": "wifi_per_seat",
+        "mean_abs_shap": 0.34624060534891316
+      },
+      {
+        "feature": "hour_cos",
+        "mean_abs_shap": 0.3404551467870613
+      }
+    ]
+  },
+  "full_per_room_shap": {
+    "1": [
+      {
+        "feature": "logit_p_env",
+        "mean_abs_shap": 0.6065689949280199
+      },
+      {
+        "feature": "p_env",
+        "mean_abs_shap": 0.5015508550182246
+      },
+      {
+        "feature": "supply_air_humidity",
+        "mean_abs_shap": 0.39840010488017225
+      },
+      {
+        "feature": "hour",
+        "mean_abs_shap": 0.3901509463562063
+      },
+      {
+        "feature": "room_id",
+        "mean_abs_shap": 0.3758936800524586
+      },
+      {
+        "feature": "hour_sin",
+        "mean_abs_shap": 0.34957129136841886
+      }
+    ],
+    "2": [
+      {
+        "feature": "logit_p_env",
+        "mean_abs_shap": 0.6812086606785732
+      },
+      {
+        "feature": "p_env",
+        "mean_abs_shap": 0.574587987633725
+      },
+      {
+        "feature": "supply_air_humidity",
+        "mean_abs_shap": 0.42883727377645786
+      },
+      {
+        "feature": "hour",
+        "mean_abs_shap": 0.3995095543947505
+      },
+      {
+        "feature": "hour_sin",
+        "mean_abs_shap": 0.3540769761613783
+      },
+      {
+        "feature": "fan_per_m2",
+        "mean_abs_shap": 0.2779306478441055
+      }
+    ],
+    "3": [
+      {
+        "feature": "p_env",
+        "mean_abs_shap": 1.0828619781009812
+      },
+      {
+        "feature": "logit_p_env",
+        "mean_abs_shap": 1.0540340927392977
+      },
+      {
+        "feature": "light_abs_delta_15m",
+        "mean_abs_shap": 0.4311033042742705
+      },
+      {
+        "feature": "hour",
+        "mean_abs_shap": 0.4229907178884305
+      },
+      {
+        "feature": "hour_sin",
+        "mean_abs_shap": 0.34464041568317755
+      },
+      {
+        "feature": "hour_cos",
+        "mean_abs_shap": 0.29982016378457516
+      }
+    ],
+    "4": [
+      {
+        "feature": "light_abs_delta_15m",
+        "mean_abs_shap": 1.445382161894481
+      },
+      {
+        "feature": "p_env",
+        "mean_abs_shap": 1.0085014799823695
+      },
+      {
+        "feature": "logit_p_env",
+        "mean_abs_shap": 0.9082487598888326
+      },
+      {
+        "feature": "supply_air_humidity",
+        "mean_abs_shap": 0.5837515802197452
+      },
+      {
+        "feature": "hour_sin",
+        "mean_abs_shap": 0.3845043041491496
+      },
+      {
+        "feature": "hour",
+        "mean_abs_shap": 0.3632036169967994
+      }
+    ],
+    "5": [
+      {
+        "feature": "logit_p_env",
+        "mean_abs_shap": 0.6967659749950521
+      },
+      {
+        "feature": "p_env",
+        "mean_abs_shap": 0.6342653140123058
+      },
+      {
+        "feature": "hour",
+        "mean_abs_shap": 0.5075184151404266
+      },
+      {
+        "feature": "light_abs_delta_15m",
+        "mean_abs_shap": 0.45989785108411635
+      },
+      {
+        "feature": "hour_sin",
+        "mean_abs_shap": 0.431785178175789
+      },
+      {
+        "feature": "supply_air_humidity",
+        "mean_abs_shap": 0.4106451891834097
+      }
+    ]
+  },
+  "local_examples": [
+    {
+      "case_type": "confident_empty",
+      "id": "R5_202112100650",
+      "room_id": 5,
+      "timestamp": "2021-12-10 06:50:00+08:00",
+      "p_env": 0.000660437643079423,
+      "p_full": 0.00037045704740685875,
+      "actual": 0,
+      "environmental_model_explanation": {
+        "bias_log_odds": -0.47933389208783816,
+        "top_shap_drivers": [
+          {
+            "feature": "hour_sin",
+            "shap_log_odds": -1.6133452384285845,
+            "value": 0.9762960071199334
+          },
+          {
+            "feature": "hour",
+            "shap_log_odds": -0.9652323557891319,
+            "value": 6.833333333333333
+          },
+          {
+            "feature": "supply_air_temperature",
+            "shap_log_odds": -0.4152019623618608,
+            "value": 26.89988518
+          },
+          {
+            "feature": "indoor_co2",
+            "shap_log_odds": -0.3815827721779048,
+            "value": 427.4285583496094
+          },
+          {
+            "feature": "floor_area_m2",
+            "shap_log_odds": -0.31977504517966243,
+            "value": 182.8
+          }
+        ]
+      },
+      "full_model_explanation": {
+        "bias_log_odds": -0.4964442429716535,
+        "top_shap_drivers": [
+          {
+            "feature": "logit_p_env",
+            "shap_log_odds": -1.118812082682609,
+            "value": -7.321947191291562
+          },
+          {
+            "feature": "p_env",
+            "shap_log_odds": -0.9569937459449519,
+            "value": 0.000660437643079423
+          },
+          {
+            "feature": "hour_sin",
+            "shap_log_odds": -0.8090825941874816,
+            "value": 0.9762960071199334
+          },
+          {
+            "feature": "light_abs_delta_15m",
+            "shap_log_odds": -0.5769544433082331,
+            "value": 0.0
+          },
+          {
+            "feature": "hour",
+            "shap_log_odds": -0.5463962508340389,
+            "value": 6.833333333333333
+          }
+        ]
+      }
+    },
+    {
+      "case_type": "confident_occupied",
+      "id": "R4_202112101105",
+      "room_id": 4,
+      "timestamp": "2021-12-10 11:05:00+08:00",
+      "p_env": 0.995254549829761,
+      "p_full": 0.9998022402108224,
+      "actual": 1,
+      "environmental_model_explanation": {
+        "bias_log_odds": -0.47933389208783816,
+        "top_shap_drivers": [
+          {
+            "feature": "hour",
+            "shap_log_odds": 0.8170396537097128,
+            "value": 11.083333333333334
+          },
+          {
+            "feature": "hour_cos",
+            "shap_log_odds": 0.5445227651920787,
+            "value": -0.9713420698132614
+          },
+          {
+            "feature": "supply_air_humidity",
+            "shap_log_odds": 0.4415102825116219,
+            "value": 95.07312775
+          },
+          {
+            "feature": "night_baseline_age_days",
+            "shap_log_odds": 0.39445361790645217,
+            "value": 25.211805555555557
+          },
+          {
+            "feature": "cooling_coil_valve_position",
+            "shap_log_odds": 0.32927278336809357,
+            "value": 48.01318741
+          }
+        ]
+      },
+      "full_model_explanation": {
+        "bias_log_odds": -0.4964442429716535,
+        "top_shap_drivers": [
+          {
+            "feature": "light_abs_delta_15m",
+            "shap_log_odds": 1.984284956061656,
+            "value": 0.4043000000001483
+          },
+          {
+            "feature": "p_env",
+            "shap_log_odds": 0.9893376603575541,
+            "value": 0.995254549829761
+          },
+          {
+            "feature": "logit_p_env",
+            "shap_log_odds": 0.78982116910668,
+            "value": 5.34581223330507
+          },
+          {
+            "feature": "light_on_but_quiet",
+            "shap_log_odds": 0.7036521882462763,
+            "value": 0.15333000000009628
+          },
+          {
+            "feature": "supply_air_humidity",
+            "shap_log_odds": 0.6735452664612332,
+            "value": 95.07312775
+          }
+        ]
+      }
+    },
+    {
+      "case_type": "lighting_vs_env_contrast",
+      "id": "R1_202112100150",
+      "room_id": 1,
+      "timestamp": "2021-12-10 01:50:00+08:00",
+      "p_env": 0.00010911924921349069,
+      "p_full": 0.0005832032013252409,
+      "actual": 0,
+      "environmental_model_explanation": {
+        "bias_log_odds": -0.47933389208783816,
+        "top_shap_drivers": [
+          {
+            "feature": "hour",
+            "shap_log_odds": -2.1270984920946936,
+            "value": 1.8333333333333335
+          },
+          {
+            "feature": "temp_setpoint",
+            "shap_log_odds": -0.6589326382817462,
+            "value": 24.0
+          },
+          {
+            "feature": "hour_cos",
+            "shap_log_odds": -0.6092454700042926,
+            "value": 0.8870108331782217
+          },
+          {
+            "feature": "supply_air_temperature",
+            "shap_log_odds": -0.534092101234919,
+            "value": 27.30207062
+          },
+          {
+            "feature": "indoor_co2",
+            "shap_log_odds": -0.39113525333725063,
+            "value": 422.3999938964844
+          }
+        ]
+      },
+      "full_model_explanation": {
+        "bias_log_odds": -0.4964442429716535,
+        "top_shap_drivers": [
+          {
+            "feature": "logit_p_env",
+            "shap_log_odds": -1.0161161467304503,
+            "value": -9.122960119064542
+          },
+          {
+            "feature": "p_env",
+            "shap_log_odds": -0.8595425797365974,
+            "value": 0.00010911924921349069
+          },
+          {
+            "feature": "hour",
+            "shap_log_odds": -0.6634017618561593,
+            "value": 1.8333333333333335
+          },
+          {
+            "feature": "hour_cos",
+            "shap_log_odds": -0.3694028560175876,
+            "value": 0.8870108331782217
+          },
+          {
+            "feature": "indoor_co2",
+            "shap_log_odds": -0.31101993744946255,
+            "value": 422.3999938964844
+          }
+        ]
+      }
+    }
+  ]
+}

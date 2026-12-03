@@ -1,0 +1,96 @@
+{
+  "version": "bootstrap-rf-v1",
+  "dataset_fingerprint": "da8d7ca92ff25230c9f2ccd0818f21d4b5341431683272aecd38e0690133a468",
+  "feature_schema": "past-only-v1",
+  "evaluation_start": "2021-09-20T00:00:00+08:00",
+  "evaluation_end": "2021-09-21T00:00:00+08:00",
+  "metrics": {
+    "macro_f1": 0.8751278345850747,
+    "classification_report": {
+      "0": {
+        "precision": 0.9288645690834473,
+        "recall": 0.8424317617866005,
+        "f1-score": 0.8835393623942746,
+        "support": 806.0
+      },
+      "1": {
+        "precision": 0.8208744710860366,
+        "recall": 0.917981072555205,
+        "f1-score": 0.8667163067758749,
+        "support": 634.0
+      },
+      "accuracy": 0.8756944444444444,
+      "macro avg": {
+        "precision": 0.874869520084742,
+        "recall": 0.8802064171709028,
+        "f1-score": 0.8751278345850747,
+        "support": 1440.0
+      },
+      "weighted avg": {
+        "precision": 0.8813189287151428,
+        "recall": 0.8756944444444444,
+        "f1-score": 0.8761325448511734,
+        "support": 1440.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        679,
+        127
+      ],
+      [
+        52,
+        582
+      ]
+    ],
+    "occupied_as_empty": 52,
+    "rows": 1440,
+    "per_room": {
+      "1": {
+        "macro_f1": 0.8518351214003388,
+        "rows": 288,
+        "occupied_as_empty": 10
+      },
+      "2": {
+        "macro_f1": 0.8297117516629712,
+        "rows": 288,
+        "occupied_as_empty": 24
+      },
+      "3": {
+        "macro_f1": 0.7834172455547765,
+        "rows": 288,
+        "occupied_as_empty": 0
+      },
+      "4": {
+        "macro_f1": 0.9434429126899965,
+        "rows": 288,
+        "occupied_as_empty": 12
+      },
+      "5": {
+        "macro_f1": 0.9443478260869564,
+        "rows": 288,
+        "occupied_as_empty": 6
+      }
+    },
+    "transition_diagnostics": {
+      "arrival_events": 12,
+      "departure_events": 12,
+      "near_transition_rows": 154,
+      "near_transition_errors": 55,
+      "occupied_as_empty_near_transition": 19
+    }
+  },
+  "stage": "provisional end-to-end baseline",
+  "available_dates": [
+    "2021-09-20"
+  ],
+  "threshold": 0.5,
+  "policy": {
+    "vacancy_minutes": 15,
+    "confidence": 0.9,
+    "load_minutes": 10,
+    "standby_multiplier": 1.5,
+    "env_vacancy_minutes": 30,
+    "env_prob_threshold": 0.05
+  }
+}

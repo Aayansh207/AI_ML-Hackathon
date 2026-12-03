@@ -1,0 +1,38 @@
+{
+  "model_version": "heldout-bcd5fe2b6105",
+  "submission_model_version": "submission-bcd5fe2b6105",
+  "feature_schema": "past-only-v1",
+  "dataset_fingerprint": "da8d7ca92ff25230c9f2ccd0818f21d4b5341431683272aecd38e0690133a468",
+  "policy": {
+    "vacancy_minutes": 30,
+    "confidence": 0.95,
+    "load_minutes": 10
+  },
+  "files": {
+    "submission.csv": "133a220e6a5a0a1f2f3597cd6f5f2130bac41f3eeebcfb599d561f512fc56cae",
+    "artifacts/experiment-progress.json": "2505426146fc1e3dc46e0095f42934c98cec1208e58a48eae71ed06fdd1cb922",
+    "artifacts/model.json": "24cd0bdf62236e09d74551932b6f4ffb7bd2844ee2b3a57ef8bc7202ce01393a",
+    "artifacts/standby.json": "11b688219ece79f30bea03c8c3eb98ebda7f877f62193fe4c28332d1e6adaa8b",
+    "artifacts/transition-errors.json": "e409b198a94862c02125f5712b3eb1b1c5b2dd2b13dfc59731d8efca3c23b24e",
+    "artifacts/replay.json": "961ad18726b6a1ac285e11a5e66cb04be7d2a318f21fe4736c3727b56ef80931",
+    "artifacts/incidents.json": "48aa71e70bde8cce1d03496769010355bb5beea8a1ac01c2669b311e89029927",
+    "artifacts/energy-accounting.json": "583f327b5e25fce0bc7527c6f1fca09872afd8521bdec6c94b68da3dea1dbce2",
+    "artifacts/bootstrap-evaluation.json": "c65f27cd4f8f61522a3c1b447a5d7eb6fe4179b6e48aaa08a1eda0019ce566db",
+    "artifacts/submission-validation.json": "db75db3d4df15e1912797386686a0ff56ebb0e625853dec7099d9b56ce7ffe6e",
+    "artifacts/policy-evaluation.json": "24fd9cd3c193c96bea5b71fc5dae1dc8a1b49e326c115f7357e43d1fef0985a1",
+    "artifacts/evaluation.json": "40f7c47c955a02e668147f227d92a5451080ccca3d92d15c95b74e338813a315",
+    "artifacts/demo-cases.json": "3767f6fe014ef0cf439ef0a3f8fedb5a24bbfd44c380e683e914761f83601497",
+    "artifacts/model.joblib": "920a82e38813f67c70672f369a19d67e2647b925202199fb86c25c80d7b77360",
+    "artifacts/submission-model.joblib": "21a590b2aeeac5da61f33d566797cad56813d69bf813fa79204aff13f0b8a314",
+    "artifacts/replay.sqlite": "72eded7b9e9d3cebcacdfbae202e9ca815a22f5a38efa5b1b28d62ccb629558b",
+    "artifacts/recovery.html": "30de75b9d760f65040a0cb1f5571843971232cd646afad24435ff587ba20d99e",
+    "requirements.lock": "c7e3265eb46d44c49fcb05439664e5c2febdc8aecf48bf089c2f162ca27849bb",
+    "frontend/package-lock.json": "36a4706df4bd11f9537922ca02dd7b8c618e67d8e74431a8d399930622b61c8e",
+    "energy/__init__.py": "8037001b545edc07d4ffb062e19b39bd0e6c97d4d4bfc1ead0d61cee4ec35894",
+    "energy/api.py": "6b1e59e9b7cd8db9580fb75752f380f9b0ad0dca8a9963cda28415224d353d1b",
+    "energy/build.py": "0df149940cd4d4adaeb3858ae9dec3a53da0d8cadf0e8789f8f87f0c6478e28c",
+    "energy/export.py": "736368640ba48fb644d3243d8914a36b1706d7fdab0b383e22f9d4fa47fc12e4",
+    "energy/features.py": "932282b9544a9b6c167c57278c15ac42a02799035ac49580015df96e459ac859",
+    "energy/policy.py": "fa2d0e314f496370e1ed342926e95f6c8eb52e99383bc6e7cd070bd814bca03b"
+  }
+}

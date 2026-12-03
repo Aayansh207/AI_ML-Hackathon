@@ -1,0 +1,32 @@
+{
+  "selected": {
+    "incidents": 4,
+    "estimated_excess_kwh": 0.4023379999962331,
+    "occupied_action_intervals": 0,
+    "occupied_incidents": 0,
+    "action_intervals": 23,
+    "recorded_kwh": 150.4104442523836,
+    "official_predicted_waste_kwh": 15.033175619011896,
+    "waste_share_percent": 9.994768444262247,
+    "policy_simulated_savings_kwh": 0.4023379999962331,
+    "fixed_schedule_simulated_savings_kwh": 19.121048999963246,
+    "fixed_schedule_occupied_intervals": 51,
+    "measured_savings_kwh": null,
+    "simulation_assumption": "All flagged above-standby energy avoided after decision; no actuation or rebound model; not measured savings."
+  },
+  "naive": {
+    "incidents": 51,
+    "estimated_excess_kwh": 15.033175619011896,
+    "occupied_action_intervals": 9,
+    "occupied_incidents": 5,
+    "action_intervals": 108,
+    "recorded_kwh": 150.4104442523836,
+    "official_predicted_waste_kwh": 15.033175619011896,
+    "waste_share_percent": 9.994768444262247,
+    "policy_simulated_savings_kwh": 15.033175619011896,
+    "fixed_schedule_simulated_savings_kwh": 19.121048999963246,
+    "fixed_schedule_occupied_intervals": 51,
+    "measured_savings_kwh": null,
+    "simulation_assumption": "All flagged above-standby energy avoided after decision; no actuation or rebound model; not measured savings."
+  }
+}

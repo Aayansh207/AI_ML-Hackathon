@@ -1,0 +1,170 @@
+[
+  {
+    "id": "R4_202112100320",
+    "room_id": 4,
+    "start": "2021-12-10T03:20:00+08:00",
+    "end": "2021-12-10T03:20:00+08:00",
+    "evidence_start": "2021-12-10T02:35:00+08:00",
+    "observed_kwh": 0.1005800000002636,
+    "baseline_kwh": 0.0029300000005605,
+    "excess_kwh": 0.0976499999997031,
+    "occupied_intervals": 0,
+    "intervals": 1,
+    "reason": "persistent confident vacancy and sustained circuit load > 1.5\u00d7standby",
+    "end_reason": "load at or below threshold",
+    "incident_type": "PERSISTENT_VACANT_LOAD",
+    "safety_status": "ADVISORY_ELIGIBLE",
+    "forgotten_light_contradiction": false,
+    "policy": {
+      "vacancy_minutes": 30,
+      "confidence": 0.95,
+      "load_minutes": 10,
+      "standby_multiplier": 1.5,
+      "env_vacancy_minutes": 30,
+      "env_prob_threshold": 0.05
+    },
+    "components": {
+      "lighting_energy": {
+        "observed_kwh": 0.0,
+        "baseline_kwh": 0.0,
+        "excess_kwh": 0.0
+      },
+      "ceiling_fan_energy": {
+        "observed_kwh": 0.0,
+        "baseline_kwh": 0.0,
+        "excess_kwh": 0.0
+      },
+      "plug_load_energy": {
+        "observed_kwh": 0.1005800000002636,
+        "baseline_kwh": 0.0029300000005605,
+        "excess_kwh": 0.0976499999997031
+      }
+    }
+  },
+  {
+    "id": "R4_202112100640",
+    "room_id": 4,
+    "start": "2021-12-10T06:40:00+08:00",
+    "end": "2021-12-10T06:40:00+08:00",
+    "evidence_start": "2021-12-10T02:35:00+08:00",
+    "observed_kwh": 0.0400399999980436,
+    "baseline_kwh": 0.0029300000005605,
+    "excess_kwh": 0.0371099999974831,
+    "occupied_intervals": 0,
+    "intervals": 1,
+    "reason": "persistent confident vacancy and sustained circuit load > 1.5\u00d7standby",
+    "end_reason": "load at or below threshold",
+    "incident_type": "PERSISTENT_VACANT_LOAD",
+    "safety_status": "ADVISORY_ELIGIBLE",
+    "forgotten_light_contradiction": false,
+    "policy": {
+      "vacancy_minutes": 30,
+      "confidence": 0.95,
+      "load_minutes": 10,
+      "standby_multiplier": 1.5,
+      "env_vacancy_minutes": 30,
+      "env_prob_threshold": 0.05
+    },
+    "components": {
+      "lighting_energy": {
+        "observed_kwh": 0.0,
+        "baseline_kwh": 0.0,
+        "excess_kwh": 0.0
+      },
+      "ceiling_fan_energy": {
+        "observed_kwh": 0.0,
+        "baseline_kwh": 0.0,
+        "excess_kwh": 0.0
+      },
+      "plug_load_energy": {
+        "observed_kwh": 0.0400399999980436,
+        "baseline_kwh": 0.0029300000005605,
+        "excess_kwh": 0.0371099999974831
+      }
+    }
+  },
+  {
+    "id": "R5_202112100510",
+    "room_id": 5,
+    "start": "2021-12-10T05:10:00+08:00",
+    "end": "2021-12-10T06:00:00+08:00",
+    "evidence_start": "2021-12-10T00:05:00+08:00",
+    "observed_kwh": 0.3691399999997873,
+    "baseline_kwh": 0.1826220000066308,
+    "excess_kwh": 0.18408199999976152,
+    "occupied_intervals": 0,
+    "intervals": 11,
+    "reason": "persistent confident vacancy and sustained circuit load > 1.5\u00d7standby",
+    "end_reason": "load at or below threshold",
+    "incident_type": "FORGOTTEN_LIGHT_CONTRADICTION",
+    "safety_status": "ADVISORY_ELIGIBLE",
+    "forgotten_light_contradiction": true,
+    "policy": {
+      "vacancy_minutes": 30,
+      "confidence": 0.95,
+      "load_minutes": 10,
+      "standby_multiplier": 1.5,
+      "env_vacancy_minutes": 30,
+      "env_prob_threshold": 0.05
+    },
+    "components": {
+      "lighting_energy": {
+        "observed_kwh": 0.18408199999976152,
+        "baseline_kwh": 0.0,
+        "excess_kwh": 0.18408199999976152
+      },
+      "ceiling_fan_energy": {
+        "observed_kwh": 0.0,
+        "baseline_kwh": 0.0,
+        "excess_kwh": 0.0
+      },
+      "plug_load_energy": {
+        "observed_kwh": 0.18505800000002579,
+        "baseline_kwh": 0.1826220000066308,
+        "excess_kwh": 0.0
+      }
+    }
+  },
+  {
+    "id": "R5_202112102310",
+    "room_id": 5,
+    "start": "2021-12-10T23:10:00+08:00",
+    "end": "2021-12-10T23:55:00+08:00",
+    "evidence_start": "2021-12-10T21:05:00+08:00",
+    "observed_kwh": 0.2504879999996762,
+    "baseline_kwh": 0.166020000006028,
+    "excess_kwh": 0.0834959999992854,
+    "occupied_intervals": 0,
+    "intervals": 10,
+    "reason": "persistent confident vacancy and sustained circuit load > 1.5\u00d7standby",
+    "end_reason": "end of available replay",
+    "incident_type": "FORGOTTEN_LIGHT_CONTRADICTION",
+    "safety_status": "ADVISORY_ELIGIBLE",
+    "forgotten_light_contradiction": true,
+    "policy": {
+      "vacancy_minutes": 30,
+      "confidence": 0.95,
+      "load_minutes": 10,
+      "standby_multiplier": 1.5,
+      "env_vacancy_minutes": 30,
+      "env_prob_threshold": 0.05
+    },
+    "components": {
+      "lighting_energy": {
+        "observed_kwh": 0.0834959999992854,
+        "baseline_kwh": 0.0,
+        "excess_kwh": 0.0834959999992854
+      },
+      "ceiling_fan_energy": {
+        "observed_kwh": 0.0,
+        "baseline_kwh": 0.0,
+        "excess_kwh": 0.0
+      },
+      "plug_load_energy": {
+        "observed_kwh": 0.1669920000003908,
+        "baseline_kwh": 0.166020000006028,
+        "excess_kwh": 0.0
+      }
+    }
+  }
+]

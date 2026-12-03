@@ -1,0 +1,13 @@
+{
+  "valid": true,
+  "rows": 12960,
+  "columns": [
+    "id",
+    "occupant_presence"
+  ],
+  "labels": [
+    0,
+    1
+  ],
+  "test_order_preserved": true
+}

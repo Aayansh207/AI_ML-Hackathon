@@ -1,0 +1,315 @@
+{
+  "version": "candidate-rf-v2-platt",
+  "deployment_version": "candidate-submission-rf-v2-platt",
+  "dataset_fingerprint": "da8d7ca92ff25230c9f2ccd0818f21d4b5341431683272aecd38e0690133a468",
+  "feature_schema": "features-v2-causal",
+  "selected_model": "Single-RF-v2 (Platt calibrated)",
+  "env_model": "M_env-CatBoost (uncalibrated raw; ECE=0.0491)",
+  "evaluation_start": "2021-12-10T00:00:00+08:00",
+  "evaluation_end": "2021-12-11T00:00:00+08:00",
+  "available_dates": [
+    "2021-12-10"
+  ],
+  "threshold": 0.5,
+  "policy": {
+    "vacancy_minutes": 30,
+    "confidence": 0.95,
+    "load_minutes": 10,
+    "standby_multiplier": 1.5,
+    "env_vacancy_minutes": 30,
+    "env_prob_threshold": 0.05
+  },
+  "metrics": {
+    "macro_f1": 0.8923462423391062,
+    "classification_report": {
+      "0": {
+        "precision": 0.9941451990632318,
+        "recall": 0.8601823708206687,
+        "f1-score": 0.9223248234655079,
+        "support": 987.0
+      },
+      "1": {
+        "precision": 0.764505119453925,
+        "recall": 0.9889624724061811,
+        "f1-score": 0.8623676612127045,
+        "support": 453.0
+      },
+      "accuracy": 0.9006944444444445,
+      "macro avg": {
+        "precision": 0.8793251592585785,
+        "recall": 0.9245724216134249,
+        "f1-score": 0.8923462423391062,
+        "support": 1440.0
+      },
+      "weighted avg": {
+        "precision": 0.921904257352804,
+        "recall": 0.9006944444444445,
+        "f1-score": 0.9034632995068135,
+        "support": 1440.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        849,
+        138
+      ],
+      [
+        5,
+        448
+      ]
+    ],
+    "occupied_as_empty": 5,
+    "rows": 1440,
+    "per_room": {
+      "1": {
+        "macro_f1": 0.9070227923293803,
+        "rows": 288,
+        "occupied_as_empty": 5
+      },
+      "2": {
+        "macro_f1": 0.8314475224346469,
+        "rows": 288,
+        "occupied_as_empty": 0
+      },
+      "3": {
+        "macro_f1": 0.7683194383501536,
+        "rows": 288,
+        "occupied_as_empty": 0
+      },
+      "4": {
+        "macro_f1": 0.9813023436992794,
+        "rows": 288,
+        "occupied_as_empty": 0
+      },
+      "5": {
+        "macro_f1": 0.8986219574201791,
+        "rows": 288,
+        "occupied_as_empty": 0
+      }
+    },
+    "transition_diagnostics": {
+      "arrival_events": 11,
+      "departure_events": 11,
+      "near_transition_rows": 125,
+      "near_transition_errors": 45,
+      "occupied_as_empty_near_transition": 5
+    },
+    "raw_uncalibrated_macro_f1": 0.8937625805060823
+  },
+  "experiments": {
+    "B0-RF": 0.8771793972810976,
+    "B1-current": 0.9186863571524198,
+    "B2-temporal": 0.9204170880525051,
+    "F1-native-nan": 0.9166828984129318,
+    "F2-no-rain-delta": 0.9232699431273486,
+    "F3-physical": 0.9221571588246813,
+    "F4-night-norm": 0.9226835683779149,
+    "F5-compact-temporal": 0.9267513659516522,
+    "F6-sound-hvac-resid": 0.9256664773642176,
+    "M_env-HGB-no-illum": 0.9021950758355683,
+    "M_env-HGB-with-illum": 0.9021703171988189,
+    "M_env-LGBM": 0.9006622369972963,
+    "M_env-CatBoost": 0.9013498869950864,
+    "M_env-XGB": 0.9080790178782514,
+    "Single-LGBM-v2": 0.9274537593413728,
+    "Single-CatBoost-v2": 0.9299456651562434,
+    "Single-XGB-v2": 0.92741085109931,
+    "Single-ExtraTrees-v2": 0.9295339512602646,
+    "Single-RF-v2": 0.9320569849459461,
+    "TwoStage-HGB": 0.9176139968152022,
+    "TwoStage-LGBM": 0.9220283465052602,
+    "TwoStage-CatBoost": 0.9202054224166064,
+    "TwoStage-NoContra-LGBM": 0.9221344221521439,
+    "TwoStage-CatBoost-weighted": 0.9196379739158809,
+    "TwoStage-LGBM-weighted": 0.9239361589740187,
+    "TwoStage-Blend-LogOdds": 0.9232853148445912
+  },
+  "fold_range": {
+    "B0-RF": [
+      0.8571521742585632,
+      0.8854095576620571
+    ],
+    "B1-current": [
+      0.8994942476661774,
+      0.9372037708016623
+    ],
+    "B2-temporal": [
+      0.9079621381758826,
+      0.9329532193092673
+    ],
+    "F1-native-nan": [
+      0.9027702808587696,
+      0.9293280969233955
+    ],
+    "F2-no-rain-delta": [
+      0.9053494276424212,
+      0.9386302185726108
+    ],
+    "F3-physical": [
+      0.9065021725336373,
+      0.9364114084702153
+    ],
+    "F4-night-norm": [
+      0.9054723463978318,
+      0.9405173749160944
+    ],
+    "F5-compact-temporal": [
+      0.9124959504162268,
+      0.9412897234365445
+    ],
+    "F6-sound-hvac-resid": [
+      0.9108245442959735,
+      0.9401570088511175
+    ],
+    "M_env-HGB-no-illum": [
+      0.8793079801720253,
+      0.9109820089955023
+    ],
+    "M_env-HGB-with-illum": [
+      0.8799005058111867,
+      0.9118604760119939
+    ],
+    "M_env-LGBM": [
+      0.8737551261114629,
+      0.9092009389729422
+    ],
+    "M_env-CatBoost": [
+      0.8812915479582146,
+      0.9166410594116019
+    ],
+    "M_env-XGB": [
+      0.8796875,
+      0.9225120817070322
+    ],
+    "Single-LGBM-v2": [
+      0.9131765084016338,
+      0.9407067622670366
+    ],
+    "Single-CatBoost-v2": [
+      0.914976184556282,
+      0.9444169304754855
+    ],
+    "Single-XGB-v2": [
+      0.9130424683772655,
+      0.9426080336858131
+    ],
+    "Single-ExtraTrees-v2": [
+      0.9171715984746542,
+      0.9416337970018261
+    ],
+    "Single-RF-v2": [
+      0.9218546979416793,
+      0.9420180379675988
+    ],
+    "TwoStage-HGB": [
+      0.890625,
+      0.9367662257757456
+    ],
+    "TwoStage-LGBM": [
+      0.8805662556829075,
+      0.9397076663335793
+    ],
+    "TwoStage-CatBoost": [
+      0.8932453090545056,
+      0.9442478101417404
+    ],
+    "TwoStage-NoContra-LGBM": [
+      0.9041031149301826,
+      0.9387281251978752
+    ],
+    "TwoStage-CatBoost-weighted": [
+      0.8855638965054787,
+      0.9442478101417404
+    ],
+    "TwoStage-LGBM-weighted": [
+      0.9041832560676302,
+      0.9397076663335793
+    ],
+    "TwoStage-Blend-LogOdds": [
+      0.8893200739828584,
+      0.9433988320458762
+    ]
+  },
+  "feature_columns": [
+    "room_id",
+    "floor_area_m2",
+    "room_volume_m3",
+    "seating_capacity",
+    "voc",
+    "sound_pressure_level",
+    "indoor_relative_humidity",
+    "air_temperature",
+    "illuminance",
+    "pm2_5",
+    "indoor_co2",
+    "wifi_connected_devices",
+    "ceiling_fan_energy",
+    "lighting_energy",
+    "plug_load_energy",
+    "chilled_water_energy",
+    "fcu_fan_energy",
+    "ahu_fan_energy",
+    "temp_setpoint",
+    "fcu_fan_speed",
+    "ahu_fan_speed",
+    "supply_air_flow",
+    "damper_position",
+    "cooling_coil_valve_position",
+    "cooling_coil_valve_command",
+    "offcoil_air_temp",
+    "offcoil_temp_setpoint",
+    "pressure_across_filter",
+    "supply_air_humidity",
+    "supply_air_pressure",
+    "supply_air_temperature",
+    "barometric_pressure",
+    "dry_bulb_temp",
+    "global_horizontal_solar_radiation",
+    "wind_direction",
+    "wind_speed",
+    "outdoor_co2",
+    "outdoor_relative_humidity",
+    "hour",
+    "weekday",
+    "hour_sin",
+    "hour_cos",
+    "fresh_segment",
+    "rainfall_delta_5m",
+    "temp_error",
+    "delta_t_supply",
+    "co2_excess",
+    "cooling_proxy",
+    "co2_vent_term",
+    "wifi_per_seat",
+    "lighting_per_m2",
+    "fan_per_m2",
+    "plug_per_m2",
+    "sound_above_night",
+    "co2_above_night",
+    "wifi_above_night",
+    "voc_above_night",
+    "plug_energy_above_night",
+    "lighting_energy_above_night",
+    "night_baseline_count",
+    "night_baseline_age_days",
+    "co2_diff_5m",
+    "co2_diff_15m",
+    "co2_diff_30m",
+    "wifi_pastmax_15m",
+    "wifi_range_15m",
+    "sound_pastmax_15m",
+    "sound_paststd_15m",
+    "sound_ewma_contrast",
+    "temp_diff_15m",
+    "light_delta_5m",
+    "light_abs_delta_15m",
+    "light_flat_on_steps",
+    "light_on_but_quiet",
+    "light_on_co2_decay"
+  ],
+  "benchmark": {
+    "public_leaderboard_macro_f1": 0.8827,
+    "comparable": false,
+    "reason": "Different/undisclosed split"
+  }
+}

@@ -1,0 +1,885 @@
+{
+  "train_rows": 39168,
+  "test_rows": 12960,
+  "date_coverage": {
+    "train_start": "2021-09-07 00:00:00+08:00",
+    "train_end": "2021-12-10 23:55:00+08:00",
+    "test_start": "2021-12-13 00:00:00+08:00",
+    "test_end": "2021-12-23 23:55:00+08:00",
+    "note": "Rooms 1-3 have 20 train days (no Nov); Rooms 4-5 have 38 train days. Test has 9 weekdays per room (Dec 13-23)."
+  },
+  "adversarial_validation": {
+    "all_baseline_features": {
+      "auc": 1.0,
+      "top_distinguishing_features": [
+        {
+          "feature": "rainfall_raw",
+          "auc_drop": 0.24561502879817843
+        },
+        {
+          "feature": "weekday",
+          "auc_drop": 0.0038545769481128644
+        },
+        {
+          "feature": "outdoor_co2",
+          "auc_drop": 0.0002317375995511591
+        },
+        {
+          "feature": "lighting_energy",
+          "auc_drop": 0.0002019392472177861
+        },
+        {
+          "feature": "outdoor_relative_humidity",
+          "auc_drop": 0.00012193518610455663
+        },
+        {
+          "feature": "barometric_pressure",
+          "auc_drop": 7.012053047705802e-05
+        },
+        {
+          "feature": "ceiling_fan_energy",
+          "auc_drop": 1.5071563328953689e-05
+        },
+        {
+          "feature": "supply_air_humidity",
+          "auc_drop": 1.8059607472438918e-07
+        },
+        {
+          "feature": "pm2_5",
+          "auc_drop": 1.6417824973598746e-07
+        },
+        {
+          "feature": "room_id",
+          "auc_drop": 0.0
+        }
+      ]
+    },
+    "without_rainfall_raw": {
+      "auc": 0.9999966943599714,
+      "top_distinguishing_features": [
+        {
+          "feature": "temp_setpoint",
+          "auc_drop": 0.040280558957328884
+        },
+        {
+          "feature": "supply_air_humidity",
+          "auc_drop": 0.002757537883146144
+        },
+        {
+          "feature": "outdoor_relative_humidity",
+          "auc_drop": 0.00035424740952979167
+        },
+        {
+          "feature": "outdoor_co2",
+          "auc_drop": 0.00028752536882311236
+        },
+        {
+          "feature": "weekday",
+          "auc_drop": 0.00020400789316488144
+        },
+        {
+          "feature": "ceiling_fan_energy",
+          "auc_drop": 0.00011329941016665253
+        },
+        {
+          "feature": "air_temperature",
+          "auc_drop": 9.612636524070073e-05
+        },
+        {
+          "feature": "cooling_coil_valve_position",
+          "auc_drop": 8.813088447678918e-05
+        },
+        {
+          "feature": "indoor_co2",
+          "auc_drop": 8.033241761270145e-05
+        },
+        {
+          "feature": "damper_position",
+          "auc_drop": 7.718019521707475e-05
+        }
+      ]
+    },
+    "without_rainfall_wind_room_id": {
+      "auc": 0.9999973483960201,
+      "top_distinguishing_features": [
+        {
+          "feature": "temp_setpoint",
+          "auc_drop": 0.04313156351806927
+        },
+        {
+          "feature": "supply_air_humidity",
+          "auc_drop": 0.0028792760553508767
+        },
+        {
+          "feature": "outdoor_relative_humidity",
+          "auc_drop": 0.00034618625746614856
+        },
+        {
+          "feature": "weekday",
+          "auc_drop": 0.00029749098858415185
+        },
+        {
+          "feature": "outdoor_co2",
+          "auc_drop": 0.00029105520119310224
+        },
+        {
+          "feature": "air_temperature",
+          "auc_drop": 0.00021566454889854203
+        },
+        {
+          "feature": "damper_position",
+          "auc_drop": 0.0001138740340408025
+        },
+        {
+          "feature": "cooling_coil_valve_position",
+          "auc_drop": 0.00010991733822137324
+        },
+        {
+          "feature": "ceiling_fan_energy",
+          "auc_drop": 8.791745275201397e-05
+        },
+        {
+          "feature": "lighting_energy",
+          "auc_drop": 7.020261960177798e-05
+        }
+      ]
+    },
+    "v2_normalized_temporal_subset": {
+      "auc": 0.9623453766191726,
+      "top_distinguishing_features": [
+        {
+          "feature": "temp_error",
+          "auc_drop": 0.22067659892540747
+        },
+        {
+          "feature": "co2_above_night",
+          "auc_drop": 0.08036388237429597
+        },
+        {
+          "feature": "delta_t_supply",
+          "auc_drop": 0.07833909664661327
+        },
+        {
+          "feature": "voc_above_night",
+          "auc_drop": 0.05413137491009593
+        },
+        {
+          "feature": "wifi_above_night",
+          "auc_drop": 0.03865846143177095
+        },
+        {
+          "feature": "sound_above_night",
+          "auc_drop": 0.036661980034348764
+        },
+        {
+          "feature": "sound_ewma_contrast",
+          "auc_drop": 0.004652081005285802
+        },
+        {
+          "feature": "co2_diff_15m",
+          "auc_drop": 0.002726861177176502
+        },
+        {
+          "feature": "rainfall_delta_5m",
+          "auc_drop": 0.0018621179178099911
+        },
+        {
+          "feature": "co2_diff_5m",
+          "auc_drop": 0.0004919026630500293
+        }
+      ]
+    }
+  },
+  "before_after_transformations": {
+    "rainfall_raw -> rainfall_delta_5m": {
+      "before": {
+        "ks_stat": 0.5970094635076253,
+        "ks_pvalue": 0.0,
+        "missing_train": 0.0,
+        "missing_test": 0.0,
+        "missing_diff": 0.0,
+        "train_quantiles": {
+          "p10": 5.696149349,
+          "p50": 13.52120018,
+          "p90": 23.00298309
+        },
+        "test_quantiles": {
+          "p10": 5.038022995,
+          "p50": 11.0271759,
+          "p90": 11.0271759
+        }
+      },
+      "after": {
+        "ks_stat": 0.02134534227557483,
+        "ks_pvalue": 0.00027790914312182647,
+        "missing_train": 0.0009701797385620915,
+        "missing_test": 0.0007716049382716049,
+        "missing_diff": -0.00019857480029048663,
+        "train_quantiles": {
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        },
+        "test_quantiles": {
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 0.0
+        }
+      }
+    },
+    "indoor_co2 -> co2_above_night": {
+      "before": {
+        "ks_stat": 0.18423074268702616,
+        "ks_pvalue": 1.5233454403619563e-288,
+        "missing_train": 0.0003829656862745098,
+        "missing_test": 0.005401234567901234,
+        "missing_diff": 0.005018268881626724,
+        "train_quantiles": {
+          "p10": 419.03999634,
+          "p50": 456.3333435058594,
+          "p90": 539.5301025362501
+        },
+        "test_quantiles": {
+          "p10": 414.23333740234375,
+          "p50": 437.6666564941406,
+          "p90": 526.8099914550783
+        }
+      },
+      "after": {
+        "ks_stat": 0.2554506516525609,
+        "ks_pvalue": 0.0,
+        "missing_train": 0.009574142156862746,
+        "missing_test": 0.005401234567901234,
+        "missing_diff": -0.0041729075889615115,
+        "train_quantiles": {
+          "p10": -33.063320930000025,
+          "p50": 11.574386599999912,
+          "p90": 80.33898925781251
+        },
+        "test_quantiles": {
+          "p10": -44.410693359374946,
+          "p50": -6.216644287109375,
+          "p90": 66.8502151489259
+        }
+      }
+    },
+    "sound_pressure_level -> sound_above_night": {
+      "before": {
+        "ks_stat": 0.1502792083976337,
+        "ks_pvalue": 1.1973937592587889e-191,
+        "missing_train": 0.0003829656862745098,
+        "missing_test": 0.005401234567901234,
+        "missing_diff": 0.005018268881626724,
+        "train_quantiles": {
+          "p10": 48.88333511352539,
+          "p50": 54.81000137,
+          "p90": 62.5099983215332
+        },
+        "test_quantiles": {
+          "p10": 48.39666748046875,
+          "p50": 53.24666595458984,
+          "p90": 62.1866683959961
+        }
+      },
+      "after": {
+        "ks_stat": 0.06890084202365732,
+        "ks_pvalue": 2.2138850761254975e-40,
+        "missing_train": 0.009574142156862746,
+        "missing_test": 0.005401234567901234,
+        "missing_diff": -0.0041729075889615115,
+        "train_quantiles": {
+          "p10": -4.494998930000001,
+          "p50": -0.7416648849999987,
+          "p90": 1.3744350434062593
+        },
+        "test_quantiles": {
+          "p10": -4.210020637512207,
+          "p50": -1.2321434020996094,
+          "p90": 1.2199995040893619
+        }
+      }
+    },
+    "wifi_connected_devices -> wifi_above_night": {
+      "before": {
+        "ks_stat": 0.172226193718228,
+        "ks_pvalue": 4.8591519474664806e-253,
+        "missing_train": 0.0,
+        "missing_test": 0.0,
+        "missing_diff": 0.0,
+        "train_quantiles": {
+          "p10": 1.0,
+          "p50": 2.0,
+          "p90": 5.0
+        },
+        "test_quantiles": {
+          "p10": 1.0,
+          "p50": 1.0,
+          "p90": 3.0
+        }
+      },
+      "after": {
+        "ks_stat": 0.13808292677340295,
+        "ks_pvalue": 4.817398206959932e-162,
+        "missing_train": 0.009191176470588236,
+        "missing_test": 0.0,
+        "missing_diff": -0.009191176470588236,
+        "train_quantiles": {
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 4.0
+        },
+        "test_quantiles": {
+          "p10": 0.0,
+          "p50": 0.0,
+          "p90": 2.0
+        }
+      }
+    },
+    "air_temperature -> temp_error": {
+      "before": {
+        "ks_stat": 0.1951814406318083,
+        "ks_pvalue": 0.0,
+        "missing_train": 0.0,
+        "missing_test": 0.0,
+        "missing_diff": 0.0,
+        "train_quantiles": {
+          "p10": 25.36466599,
+          "p50": 27.32966614,
+          "p90": 28.458950231
+        },
+        "test_quantiles": {
+          "p10": 26.21699905395508,
+          "p50": 27.621665954589844,
+          "p90": 28.62466621398925
+        }
+      },
+      "after": {
+        "ks_stat": 0.11405455700798837,
+        "ks_pvalue": 8.32814943146658e-111,
+        "missing_train": 0.0,
+        "missing_test": 0.0,
+        "missing_diff": 0.0,
+        "train_quantiles": {
+          "p10": -0.1856665079999992,
+          "p50": 1.3941425299999999,
+          "p90": 2.968334198598636
+        },
+        "test_quantiles": {
+          "p10": -2.9223995208740234,
+          "p50": 1.4723329551415993,
+          "p90": 3.887833404541019
+        }
+      }
+    }
+  },
+  "top_15_shifted_features": [
+    {
+      "feature": "rainfall_raw",
+      "ks_stat": 0.5970094635076253,
+      "ks_pvalue": 0.0,
+      "missing_train": 0.0,
+      "missing_test": 0.0,
+      "missing_diff": 0.0,
+      "train_quantiles": {
+        "p10": 5.696149349,
+        "p50": 13.52120018,
+        "p90": 23.00298309
+      },
+      "test_quantiles": {
+        "p10": 5.038022995,
+        "p50": 11.0271759,
+        "p90": 11.0271759
+      }
+    },
+    {
+      "feature": "fcu_fan_speed",
+      "ks_stat": 0.3688594363845211,
+      "ks_pvalue": 0.0,
+      "missing_train": 0.7061121323529411,
+      "missing_test": 0.6,
+      "missing_diff": -0.10611213235294115,
+      "train_quantiles": {
+        "p10": 0.0,
+        "p50": 27.19447136,
+        "p90": 30.34322
+      },
+      "test_quantiles": {
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 27.28512001
+      }
+    },
+    {
+      "feature": "fcu_fan_energy",
+      "ks_stat": 0.35427164784245585,
+      "ks_pvalue": 0.0,
+      "missing_train": 0.7061376633986928,
+      "missing_test": 0.6,
+      "missing_diff": -0.1061376633986928,
+      "train_quantiles": {
+        "p10": 0.0,
+        "p50": 0.0086669999998321,
+        "p90": 0.0220000000003892
+      },
+      "test_quantiles": {
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0087889999999788
+      }
+    },
+    {
+      "feature": "supply_air_humidity",
+      "ks_stat": 0.2996961805555556,
+      "ks_pvalue": 0.0,
+      "missing_train": 0.29411764705882354,
+      "missing_test": 0.4,
+      "missing_diff": 0.10588235294117648,
+      "train_quantiles": {
+        "p10": 90.34212494,
+        "p50": 94.86452484,
+        "p90": 95.1583786
+      },
+      "test_quantiles": {
+        "p10": 89.37657166,
+        "p50": 93.01012421,
+        "p90": 95.18846893
+      }
+    },
+    {
+      "feature": "temp_setpoint",
+      "ks_stat": 0.25618248456790116,
+      "ks_pvalue": 0.0,
+      "missing_train": 0.0,
+      "missing_test": 0.0,
+      "missing_diff": 0.0,
+      "train_quantiles": {
+        "p10": 24.2,
+        "p50": 26.0,
+        "p90": 26.70000076
+      },
+      "test_quantiles": {
+        "p10": 23.0,
+        "p50": 26.5,
+        "p90": 31.0
+      }
+    },
+    {
+      "feature": "wind_direction",
+      "ks_stat": 0.2534325072621641,
+      "ks_pvalue": 0.0,
+      "missing_train": 0.0,
+      "missing_test": 0.0,
+      "missing_diff": 0.0,
+      "train_quantiles": {
+        "p10": 61.7602005,
+        "p50": 147.19235995,
+        "p90": 296.4550903300001
+      },
+      "test_quantiles": {
+        "p10": 37.00605774,
+        "p50": 225.61644745,
+        "p90": 329.5693054
+      }
+    },
+    {
+      "feature": "pm2_5",
+      "ks_stat": 0.22551172750961257,
+      "ks_pvalue": 0.0,
+      "missing_train": 0.0003829656862745098,
+      "missing_test": 0.005401234567901234,
+      "missing_diff": 0.005018268881626724,
+      "train_quantiles": {
+        "p10": 1.137930989,
+        "p50": 3.068965435,
+        "p90": 7.0
+      },
+      "test_quantiles": {
+        "p10": 1.9333332777023315,
+        "p50": 4.392857074737549,
+        "p90": 9.766666412353516
+      }
+    },
+    {
+      "feature": "lighting_energy",
+      "ks_stat": 0.21900871459694993,
+      "ks_pvalue": 0.0,
+      "missing_train": 0.0,
+      "missing_test": 0.0,
+      "missing_diff": 0.0,
+      "train_quantiles": {
+        "p10": 0.0,
+        "p50": 0.0097600000008242,
+        "p90": 0.1010740000001533
+      },
+      "test_quantiles": {
+        "p10": 0.0,
+        "p50": 0.0041857142841763,
+        "p90": 0.0578957142861327
+      }
+    },
+    {
+      "feature": "supply_air_temperature",
+      "ks_stat": 0.19591730210602765,
+      "ks_pvalue": 0.0,
+      "missing_train": 0.0,
+      "missing_test": 0.0,
+      "missing_diff": 0.0,
+      "train_quantiles": {
+        "p10": 17.880687523000002,
+        "p50": 24.70671844,
+        "p90": 27.1261
+      },
+      "test_quantiles": {
+        "p10": 17.352899931,
+        "p50": 25.642869945,
+        "p90": 28.03173637
+      }
+    },
+    {
+      "feature": "air_temperature",
+      "ks_stat": 0.1951814406318083,
+      "ks_pvalue": 0.0,
+      "missing_train": 0.0,
+      "missing_test": 0.0,
+      "missing_diff": 0.0,
+      "train_quantiles": {
+        "p10": 25.36466599,
+        "p50": 27.32966614,
+        "p90": 28.458950231
+      },
+      "test_quantiles": {
+        "p10": 26.21699905395508,
+        "p50": 27.621665954589844,
+        "p90": 28.62466621398925
+      }
+    },
+    {
+      "feature": "voc",
+      "ks_stat": 0.18692509386650213,
+      "ks_pvalue": 4.233324990496624e-297,
+      "missing_train": 0.0003829656862745098,
+      "missing_test": 0.005401234567901234,
+      "missing_diff": 0.005018268881626724,
+      "train_quantiles": {
+        "p10": 20.0,
+        "p50": 22.79999924,
+        "p90": 162.85333557128925
+      },
+      "test_quantiles": {
+        "p10": 20.0,
+        "p50": 20.0,
+        "p90": 142.8333282470703
+      }
+    },
+    {
+      "feature": "indoor_co2",
+      "ks_stat": 0.18423074268702616,
+      "ks_pvalue": 1.5233454403619563e-288,
+      "missing_train": 0.0003829656862745098,
+      "missing_test": 0.005401234567901234,
+      "missing_diff": 0.005018268881626724,
+      "train_quantiles": {
+        "p10": 419.03999634,
+        "p50": 456.3333435058594,
+        "p90": 539.5301025362501
+      },
+      "test_quantiles": {
+        "p10": 414.23333740234375,
+        "p50": 437.6666564941406,
+        "p90": 526.8099914550783
+      }
+    },
+    {
+      "feature": "wind_speed",
+      "ks_stat": 0.18319943718228038,
+      "ks_pvalue": 1.6580138419884773e-286,
+      "missing_train": 0.0,
+      "missing_test": 0.0,
+      "missing_diff": 0.0,
+      "train_quantiles": {
+        "p10": 0.270164996,
+        "p50": 1.060643554,
+        "p90": 2.719839334
+      },
+      "test_quantiles": {
+        "p10": 0.240024999,
+        "p50": 0.7400265635000001,
+        "p90": 1.939971089
+      }
+    },
+    {
+      "feature": "wifi_connected_devices",
+      "ks_stat": 0.172226193718228,
+      "ks_pvalue": 4.8591519474664806e-253,
+      "missing_train": 0.0,
+      "missing_test": 0.0,
+      "missing_diff": 0.0,
+      "train_quantiles": {
+        "p10": 1.0,
+        "p50": 2.0,
+        "p90": 5.0
+      },
+      "test_quantiles": {
+        "p10": 1.0,
+        "p50": 1.0,
+        "p90": 3.0
+      }
+    },
+    {
+      "feature": "room_volume_m3",
+      "ks_stat": 0.1588235294117647,
+      "ks_pvalue": 4.862576877808886e-215,
+      "missing_train": 0.0,
+      "missing_test": 0.0,
+      "missing_diff": 0.0,
+      "train_quantiles": {
+        "p10": 220.2,
+        "p50": 581.7,
+        "p90": 1363.3
+      },
+      "test_quantiles": {
+        "p10": 220.2,
+        "p50": 486.2,
+        "p90": 1363.3
+      }
+    }
+  ],
+  "per_room_summary": {
+    "1": {
+      "train_rows": 5760,
+      "test_rows": 2592,
+      "train_dates": [
+        "2021-09-07",
+        "2021-12-10"
+      ],
+      "test_dates": [
+        "2021-12-13",
+        "2021-12-23"
+      ],
+      "top_ks_features": [
+        {
+          "feature": "air_temperature",
+          "ks_stat": 0.7240162037037037
+        },
+        {
+          "feature": "plug_load_energy",
+          "ks_stat": 0.6731481481481482
+        },
+        {
+          "feature": "rainfall_raw",
+          "ks_stat": 0.6611689814814815
+        },
+        {
+          "feature": "fcu_fan_energy",
+          "ks_stat": 0.4889424315619968
+        },
+        {
+          "feature": "fcu_fan_speed",
+          "ks_stat": 0.4736730568596766
+        },
+        {
+          "feature": "pm2_5",
+          "ks_stat": 0.44161386949400916
+        },
+        {
+          "feature": "temp_setpoint",
+          "ks_stat": 0.38763503086419754
+        },
+        {
+          "feature": "supply_air_pressure",
+          "ks_stat": 0.35942118761954445
+        }
+      ]
+    },
+    "2": {
+      "train_rows": 5760,
+      "test_rows": 2592,
+      "train_dates": [
+        "2021-09-07",
+        "2021-12-10"
+      ],
+      "test_dates": [
+        "2021-12-13",
+        "2021-12-23"
+      ],
+      "top_ks_features": [
+        {
+          "feature": "air_temperature",
+          "ks_stat": 0.7668402777777777
+        },
+        {
+          "feature": "rainfall_raw",
+          "ks_stat": 0.6611689814814815
+        },
+        {
+          "feature": "plug_load_energy",
+          "ks_stat": 0.630613425925926
+        },
+        {
+          "feature": "pm2_5",
+          "ks_stat": 0.5589291087760678
+        },
+        {
+          "feature": "supply_air_temperature",
+          "ks_stat": 0.4248263888888889
+        },
+        {
+          "feature": "sound_pressure_level",
+          "ks_stat": 0.39457360806734815
+        },
+        {
+          "feature": "temp_setpoint",
+          "ks_stat": 0.38763503086419754
+        },
+        {
+          "feature": "wind_direction",
+          "ks_stat": 0.3060570987654321
+        }
+      ]
+    },
+    "3": {
+      "train_rows": 5760,
+      "test_rows": 2592,
+      "train_dates": [
+        "2021-09-07",
+        "2021-12-10"
+      ],
+      "test_dates": [
+        "2021-12-13",
+        "2021-12-23"
+      ],
+      "top_ks_features": [
+        {
+          "feature": "rainfall_raw",
+          "ks_stat": 0.6611689814814815
+        },
+        {
+          "feature": "supply_air_humidity",
+          "ks_stat": 0.5260416666666666
+        },
+        {
+          "feature": "plug_load_energy",
+          "ks_stat": 0.5076195987654321
+        },
+        {
+          "feature": "damper_position",
+          "ks_stat": 0.4715663580246914
+        },
+        {
+          "feature": "air_temperature",
+          "ks_stat": 0.41195987654320987
+        },
+        {
+          "feature": "sound_pressure_level",
+          "ks_stat": 0.332135490715609
+        },
+        {
+          "feature": "ahu_fan_energy",
+          "ks_stat": 0.30596064814814816
+        },
+        {
+          "feature": "wind_direction",
+          "ks_stat": 0.305883487654321
+        }
+      ]
+    },
+    "4": {
+      "train_rows": 10944,
+      "test_rows": 2592,
+      "train_dates": [
+        "2021-09-07",
+        "2021-12-10"
+      ],
+      "test_dates": [
+        "2021-12-13",
+        "2021-12-23"
+      ],
+      "top_ks_features": [
+        {
+          "feature": "rainfall_raw",
+          "ks_stat": 0.5463572124756335
+        },
+        {
+          "feature": "temp_setpoint",
+          "ks_stat": 0.39126461988304095
+        },
+        {
+          "feature": "supply_air_flow",
+          "ks_stat": 0.3386228882391163
+        },
+        {
+          "feature": "air_temperature",
+          "ks_stat": 0.3341760071474984
+        },
+        {
+          "feature": "indoor_co2",
+          "ks_stat": 0.33164267906097156
+        },
+        {
+          "feature": "ceiling_fan_energy",
+          "ks_stat": 0.26407163742690054
+        },
+        {
+          "feature": "pressure_across_filter",
+          "ks_stat": 0.2285067413905133
+        },
+        {
+          "feature": "lighting_energy",
+          "ks_stat": 0.22137954840805718
+        }
+      ]
+    },
+    "5": {
+      "train_rows": 10944,
+      "test_rows": 2592,
+      "train_dates": [
+        "2021-09-07",
+        "2021-12-10"
+      ],
+      "test_dates": [
+        "2021-12-13",
+        "2021-12-23"
+      ],
+      "top_ks_features": [
+        {
+          "feature": "temp_setpoint",
+          "ks_stat": 0.8567251461988304
+        },
+        {
+          "feature": "indoor_co2",
+          "ks_stat": 0.6166576037007536
+        },
+        {
+          "feature": "rainfall_raw",
+          "ks_stat": 0.5463572124756335
+        },
+        {
+          "feature": "lighting_energy",
+          "ks_stat": 0.42976364522417154
+        },
+        {
+          "feature": "ceiling_fan_energy",
+          "ks_stat": 0.36114156920077967
+        },
+        {
+          "feature": "supply_air_flow",
+          "ks_stat": 0.2806029367483217
+        },
+        {
+          "feature": "plug_load_energy",
+          "ks_stat": 0.26638645224171537
+        },
+        {
+          "feature": "pressure_across_filter",
+          "ks_stat": 0.2285067413905133
+        }
+      ]
+    }
+  },
+  "feature_decisions": {
+    "rainfall_raw": "Cumulative non-interval rain-gauge state (0-25mm, flat across dry days, resets). Acts as date proxy (KS=0.597). Replace with causal rainfall_delta_5m or drop.",
+    "wind_direction_wind_speed": "Outdoor weather drift (KS=0.253 / 0.183); test dropping vs keeping on chronological CV.",
+    "temp_setpoint_supply_air_temp_pm2_5": "Genuine indoor/seasonal shifts (KS=0.196-0.256) that carry occupancy/HVAC information; retain and pair with causal room-relative normalization.",
+    "fcu_ahu_missingness": "Structural per-room hardware split (Rooms 1-2 FCU vs 3-5 AHU). Global KS shift is driven by unequal room counts; handle natively as NaN instead of cross-room median imputation."
+  }
+}

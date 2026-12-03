@@ -1,0 +1,1855 @@
+{
+  "splits": [
+    [
+      "2021-09-20",
+      "2021-09-25"
+    ],
+    [
+      "2021-09-27",
+      "2021-10-02"
+    ],
+    [
+      "2021-12-09",
+      "2021-12-10"
+    ]
+  ],
+  "final_start": "2021-12-10T00:00:00+08:00",
+  "final_end": "2021-12-11T00:00:00+08:00",
+  "experiments": {
+    "B0-majority": [
+      {
+        "macro_f1": 0.38377268058883945,
+        "classification_report": {
+          "0": {
+            "precision": 0.6227777777777778,
+            "recall": 1.0,
+            "f1-score": 0.7675453611776789,
+            "support": 4484.0
+          },
+          "1": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2716.0
+          },
+          "accuracy": 0.6227777777777778,
+          "macro avg": {
+            "precision": 0.3113888888888889,
+            "recall": 0.5,
+            "f1-score": 0.38377268058883945,
+            "support": 7200.0
+          },
+          "weighted avg": {
+            "precision": 0.3878521604938272,
+            "recall": 0.6227777777777778,
+            "f1-score": 0.47801019437787673,
+            "support": 7200.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            4484,
+            0
+          ],
+          [
+            2716,
+            0
+          ]
+        ],
+        "occupied_as_empty": 2716,
+        "rows": 7200,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.4626865671641791,
+            "rows": 1440,
+            "occupied_as_empty": 200
+          },
+          "2": {
+            "macro_f1": 0.45080091533180777,
+            "rows": 1440,
+            "occupied_as_empty": 258
+          },
+          "3": {
+            "macro_f1": 0.3741851368970013,
+            "rows": 1440,
+            "occupied_as_empty": 579
+          },
+          "4": {
+            "macro_f1": 0.25039042165538783,
+            "rows": 1440,
+            "occupied_as_empty": 959
+          },
+          "5": {
+            "macro_f1": 0.3333333333333333,
+            "rows": 1440,
+            "occupied_as_empty": 720
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 29,
+          "departure_events": 30,
+          "near_transition_rows": 377,
+          "near_transition_errors": 193,
+          "occupied_as_empty_near_transition": 193
+        },
+        "start": "2021-09-20",
+        "end_exclusive": "2021-09-25",
+        "training_rows": 11520
+      },
+      {
+        "macro_f1": 0.34047815333882936,
+        "classification_report": {
+          "0": {
+            "precision": 0.51625,
+            "recall": 1.0,
+            "f1-score": 0.6809563066776587,
+            "support": 3717.0
+          },
+          "1": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 3483.0
+          },
+          "accuracy": 0.51625,
+          "macro avg": {
+            "precision": 0.258125,
+            "recall": 0.5,
+            "f1-score": 0.34047815333882936,
+            "support": 7200.0
+          },
+          "weighted avg": {
+            "precision": 0.2665140625,
+            "recall": 0.51625,
+            "f1-score": 0.3515436933223413,
+            "support": 7200.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            3717,
+            0
+          ],
+          [
+            3483,
+            0
+          ]
+        ],
+        "occupied_as_empty": 3483,
+        "rows": 7200,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.38697318007662834,
+            "rows": 1440,
+            "occupied_as_empty": 531
+          },
+          "2": {
+            "macro_f1": 0.3872340425531915,
+            "rows": 1440,
+            "occupied_as_empty": 530
+          },
+          "3": {
+            "macro_f1": 0.3678665496049166,
+            "rows": 1440,
+            "occupied_as_empty": 602
+          },
+          "4": {
+            "macro_f1": 0.1937290033594625,
+            "rows": 1440,
+            "occupied_as_empty": 1094
+          },
+          "5": {
+            "macro_f1": 0.33147632311977715,
+            "rows": 1440,
+            "occupied_as_empty": 726
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 54,
+          "departure_events": 54,
+          "near_transition_rows": 608,
+          "near_transition_errors": 321,
+          "occupied_as_empty_near_transition": 321
+        },
+        "start": "2021-09-27",
+        "end_exclusive": "2021-10-02",
+        "training_rows": 18720
+      },
+      {
+        "macro_f1": 0.39849624060150374,
+        "classification_report": {
+          "0": {
+            "precision": 0.6625,
+            "recall": 1.0,
+            "f1-score": 0.7969924812030075,
+            "support": 954.0
+          },
+          "1": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 486.0
+          },
+          "accuracy": 0.6625,
+          "macro avg": {
+            "precision": 0.33125,
+            "recall": 0.5,
+            "f1-score": 0.39849624060150374,
+            "support": 1440.0
+          },
+          "weighted avg": {
+            "precision": 0.43890625,
+            "recall": 0.6625,
+            "f1-score": 0.5280075187969925,
+            "support": 1440.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            954,
+            0
+          ],
+          [
+            486,
+            0
+          ]
+        ],
+        "occupied_as_empty": 486,
+        "rows": 1440,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.4725274725274725,
+            "rows": 288,
+            "occupied_as_empty": 30
+          },
+          "2": {
+            "macro_f1": 0.4482758620689655,
+            "rows": 288,
+            "occupied_as_empty": 54
+          },
+          "3": {
+            "macro_f1": 0.36,
+            "rows": 288,
+            "occupied_as_empty": 126
+          },
+          "4": {
+            "macro_f1": 0.2781954887218045,
+            "rows": 288,
+            "occupied_as_empty": 177
+          },
+          "5": {
+            "macro_f1": 0.39622641509433965,
+            "rows": 288,
+            "occupied_as_empty": 99
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 7,
+          "departure_events": 7,
+          "near_transition_rows": 89,
+          "near_transition_errors": 43,
+          "occupied_as_empty_near_transition": 43
+        },
+        "start": "2021-12-09",
+        "end_exclusive": "2021-12-10",
+        "training_rows": 36288
+      }
+    ],
+    "B0-RF": [
+      {
+        "macro_f1": 0.8706661070713786,
+        "classification_report": {
+          "0": {
+            "precision": 0.9442240951908776,
+            "recall": 0.8494647636039251,
+            "f1-score": 0.8943413946935901,
+            "support": 4484.0
+          },
+          "1": {
+            "precision": 0.7867972204674668,
+            "recall": 0.9171575846833578,
+            "f1-score": 0.846990819449167,
+            "support": 2716.0
+          },
+          "accuracy": 0.875,
+          "macro avg": {
+            "precision": 0.8655106578291722,
+            "recall": 0.8833111741436415,
+            "f1-score": 0.8706661070713786,
+            "support": 7200.0
+          },
+          "weighted avg": {
+            "precision": 0.8848391796702132,
+            "recall": 0.875,
+            "f1-score": 0.8764797054763883,
+            "support": 7200.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            3809,
+            675
+          ],
+          [
+            225,
+            2491
+          ]
+        ],
+        "occupied_as_empty": 225,
+        "rows": 7200,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.6292609050873802,
+            "rows": 1440,
+            "occupied_as_empty": 94
+          },
+          "2": {
+            "macro_f1": 0.6896534767370632,
+            "rows": 1440,
+            "occupied_as_empty": 42
+          },
+          "3": {
+            "macro_f1": 0.9195767195767195,
+            "rows": 1440,
+            "occupied_as_empty": 6
+          },
+          "4": {
+            "macro_f1": 0.9473683931733585,
+            "rows": 1440,
+            "occupied_as_empty": 58
+          },
+          "5": {
+            "macro_f1": 0.9729150861908897,
+            "rows": 1440,
+            "occupied_as_empty": 25
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 29,
+          "departure_events": 30,
+          "near_transition_rows": 377,
+          "near_transition_errors": 125,
+          "occupied_as_empty_near_transition": 57
+        },
+        "start": "2021-09-20",
+        "end_exclusive": "2021-09-25",
+        "training_rows": 11520
+      },
+      {
+        "macro_f1": 0.8833128746651551,
+        "classification_report": {
+          "0": {
+            "precision": 0.8741876787106837,
+            "recall": 0.9047619047619048,
+            "f1-score": 0.8892120571126388,
+            "support": 3717.0
+          },
+          "1": {
+            "precision": 0.8944229048613183,
+            "recall": 0.8610393339075509,
+            "f1-score": 0.8774136922176712,
+            "support": 3483.0
+          },
+          "accuracy": 0.8836111111111111,
+          "macro avg": {
+            "precision": 0.884305291786001,
+            "recall": 0.8829006193347279,
+            "f1-score": 0.8833128746651551,
+            "support": 7200.0
+          },
+          "weighted avg": {
+            "precision": 0.8839764693610532,
+            "recall": 0.8836111111111111,
+            "f1-score": 0.8835045980946982,
+            "support": 7200.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            3363,
+            354
+          ],
+          [
+            484,
+            2999
+          ]
+        ],
+        "occupied_as_empty": 484,
+        "rows": 7200,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.7952472936621453,
+            "rows": 1440,
+            "occupied_as_empty": 155
+          },
+          "2": {
+            "macro_f1": 0.8104853974262884,
+            "rows": 1440,
+            "occupied_as_empty": 102
+          },
+          "3": {
+            "macro_f1": 0.9413724210021333,
+            "rows": 1440,
+            "occupied_as_empty": 17
+          },
+          "4": {
+            "macro_f1": 0.8436465018375099,
+            "rows": 1440,
+            "occupied_as_empty": 180
+          },
+          "5": {
+            "macro_f1": 0.9743040561298185,
+            "rows": 1440,
+            "occupied_as_empty": 30
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 54,
+          "departure_events": 54,
+          "near_transition_rows": 608,
+          "near_transition_errors": 239,
+          "occupied_as_empty_near_transition": 129
+        },
+        "start": "2021-09-27",
+        "end_exclusive": "2021-10-02",
+        "training_rows": 18720
+      },
+      {
+        "macro_f1": 0.853445860764813,
+        "classification_report": {
+          "0": {
+            "precision": 0.8910386965376782,
+            "recall": 0.9171907756813418,
+            "f1-score": 0.9039256198347108,
+            "support": 954.0
+          },
+          "1": {
+            "precision": 0.8275109170305677,
+            "recall": 0.779835390946502,
+            "f1-score": 0.8029661016949152,
+            "support": 486.0
+          },
+          "accuracy": 0.8708333333333333,
+          "macro avg": {
+            "precision": 0.8592748067841229,
+            "recall": 0.8485130833139218,
+            "f1-score": 0.853445860764813,
+            "support": 1440.0
+          },
+          "weighted avg": {
+            "precision": 0.8695980709540284,
+            "recall": 0.8708333333333333,
+            "f1-score": 0.8698517824625297,
+            "support": 1440.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            875,
+            79
+          ],
+          [
+            107,
+            379
+          ]
+        ],
+        "occupied_as_empty": 107,
+        "rows": 1440,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.4555765595463138,
+            "rows": 288,
+            "occupied_as_empty": 30
+          },
+          "2": {
+            "macro_f1": 0.5693047532475148,
+            "rows": 288,
+            "occupied_as_empty": 46
+          },
+          "3": {
+            "macro_f1": 0.9506172839506173,
+            "rows": 288,
+            "occupied_as_empty": 7
+          },
+          "4": {
+            "macro_f1": 0.9626788306033589,
+            "rows": 288,
+            "occupied_as_empty": 0
+          },
+          "5": {
+            "macro_f1": 0.7620694996643775,
+            "rows": 288,
+            "occupied_as_empty": 24
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 7,
+          "departure_events": 7,
+          "near_transition_rows": 89,
+          "near_transition_errors": 35,
+          "occupied_as_empty_near_transition": 22
+        },
+        "start": "2021-12-09",
+        "end_exclusive": "2021-12-10",
+        "training_rows": 36288
+      }
+    ],
+    "B1-current": [
+      {
+        "macro_f1": 0.9341758698723511,
+        "classification_report": {
+          "0": {
+            "precision": 0.9492769744160178,
+            "recall": 0.9516057091882248,
+            "f1-score": 0.9504399153580577,
+            "support": 4484.0
+          },
+          "1": {
+            "precision": 0.9197781885397412,
+            "recall": 0.9160530191458026,
+            "f1-score": 0.9179118243866445,
+            "support": 2716.0
+          },
+          "accuracy": 0.9381944444444444,
+          "macro avg": {
+            "precision": 0.9345275814778795,
+            "recall": 0.9338293641670137,
+            "f1-score": 0.9341758698723511,
+            "support": 7200.0
+          },
+          "weighted avg": {
+            "precision": 0.9381493768549112,
+            "recall": 0.9381944444444444,
+            "f1-score": 0.9381695965971747,
+            "support": 7200.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            4267,
+            217
+          ],
+          [
+            228,
+            2488
+          ]
+        ],
+        "occupied_as_empty": 228,
+        "rows": 7200,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.8169028306014607,
+            "rows": 1440,
+            "occupied_as_empty": 49
+          },
+          "2": {
+            "macro_f1": 0.8556661952734324,
+            "rows": 1440,
+            "occupied_as_empty": 87
+          },
+          "3": {
+            "macro_f1": 0.9334900431607167,
+            "rows": 1440,
+            "occupied_as_empty": 4
+          },
+          "4": {
+            "macro_f1": 0.9432484284281233,
+            "rows": 1440,
+            "occupied_as_empty": 70
+          },
+          "5": {
+            "macro_f1": 0.9791663049705723,
+            "rows": 1440,
+            "occupied_as_empty": 18
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 29,
+          "departure_events": 30,
+          "near_transition_rows": 377,
+          "near_transition_errors": 128,
+          "occupied_as_empty_near_transition": 69
+        },
+        "start": "2021-09-20",
+        "end_exclusive": "2021-09-25",
+        "training_rows": 11520
+      },
+      {
+        "macro_f1": 0.8998156067614712,
+        "classification_report": {
+          "0": {
+            "precision": 0.8851490236382322,
+            "recall": 0.9268227064837234,
+            "f1-score": 0.9055066368773821,
+            "support": 3717.0
+          },
+          "1": {
+            "precision": 0.9177750906892382,
+            "recall": 0.8716623600344531,
+            "f1-score": 0.8941245766455603,
+            "support": 3483.0
+          },
+          "accuracy": 0.9001388888888889,
+          "macro avg": {
+            "precision": 0.9014620571637353,
+            "recall": 0.8992425332590883,
+            "f1-score": 0.8998156067614712,
+            "support": 7200.0
+          },
+          "weighted avg": {
+            "precision": 0.9009318835741563,
+            "recall": 0.9001388888888889,
+            "f1-score": 0.9000005652402383,
+            "support": 7200.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            3445,
+            272
+          ],
+          [
+            447,
+            3036
+          ]
+        ],
+        "occupied_as_empty": 447,
+        "rows": 7200,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.8756491844049448,
+            "rows": 1440,
+            "occupied_as_empty": 58
+          },
+          "2": {
+            "macro_f1": 0.8242766016455579,
+            "rows": 1440,
+            "occupied_as_empty": 138
+          },
+          "3": {
+            "macro_f1": 0.9438880325544114,
+            "rows": 1440,
+            "occupied_as_empty": 29
+          },
+          "4": {
+            "macro_f1": 0.851855619337373,
+            "rows": 1440,
+            "occupied_as_empty": 170
+          },
+          "5": {
+            "macro_f1": 0.9576192477319977,
+            "rows": 1440,
+            "occupied_as_empty": 52
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 54,
+          "departure_events": 54,
+          "near_transition_rows": 608,
+          "near_transition_errors": 226,
+          "occupied_as_empty_near_transition": 111
+        },
+        "start": "2021-09-27",
+        "end_exclusive": "2021-10-02",
+        "training_rows": 18720
+      },
+      {
+        "macro_f1": 0.9167221780748858,
+        "classification_report": {
+          "0": {
+            "precision": 0.95,
+            "recall": 0.9360587002096437,
+            "f1-score": 0.9429778247096093,
+            "support": 954.0
+          },
+          "1": {
+            "precision": 0.878,
+            "recall": 0.9032921810699589,
+            "f1-score": 0.8904665314401623,
+            "support": 486.0
+          },
+          "accuracy": 0.925,
+          "macro avg": {
+            "precision": 0.9139999999999999,
+            "recall": 0.9196754406398013,
+            "f1-score": 0.9167221780748858,
+            "support": 1440.0
+          },
+          "weighted avg": {
+            "precision": 0.9257000000000001,
+            "recall": 0.925,
+            "f1-score": 0.9252552632311709,
+            "support": 1440.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            893,
+            61
+          ],
+          [
+            47,
+            439
+          ]
+        ],
+        "occupied_as_empty": 47,
+        "rows": 1440,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.7382048500131952,
+            "rows": 288,
+            "occupied_as_empty": 12
+          },
+          "2": {
+            "macro_f1": 0.7916947250280584,
+            "rows": 288,
+            "occupied_as_empty": 28
+          },
+          "3": {
+            "macro_f1": 0.9751402675873975,
+            "rows": 288,
+            "occupied_as_empty": 7
+          },
+          "4": {
+            "macro_f1": 0.9740256393738324,
+            "rows": 288,
+            "occupied_as_empty": 0
+          },
+          "5": {
+            "macro_f1": 0.8773055332798717,
+            "rows": 288,
+            "occupied_as_empty": 0
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 7,
+          "departure_events": 7,
+          "near_transition_rows": 89,
+          "near_transition_errors": 34,
+          "occupied_as_empty_near_transition": 15
+        },
+        "start": "2021-12-09",
+        "end_exclusive": "2021-12-10",
+        "training_rows": 36288
+      }
+    ],
+    "B2-temporal": [
+      {
+        "macro_f1": 0.9342872301954215,
+        "classification_report": {
+          "0": {
+            "precision": 0.9457313037723362,
+            "recall": 0.9560660124888493,
+            "f1-score": 0.9508705777974936,
+            "support": 4484.0
+          },
+          "1": {
+            "precision": 0.9261342332208474,
+            "recall": 0.9094256259204713,
+            "f1-score": 0.9177038825933495,
+            "support": 2716.0
+          },
+          "accuracy": 0.9384722222222223,
+          "macro avg": {
+            "precision": 0.9359327684965918,
+            "recall": 0.9327458192046603,
+            "f1-score": 0.9342872301954215,
+            "support": 7200.0
+          },
+          "weighted avg": {
+            "precision": 0.9383388532698579,
+            "recall": 0.9384722222222223,
+            "f1-score": 0.9383593633288193,
+            "support": 7200.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            4287,
+            197
+          ],
+          [
+            246,
+            2470
+          ]
+        ],
+        "occupied_as_empty": 246,
+        "rows": 7200,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.8044421016840714,
+            "rows": 1440,
+            "occupied_as_empty": 67
+          },
+          "2": {
+            "macro_f1": 0.8459436327872791,
+            "rows": 1440,
+            "occupied_as_empty": 97
+          },
+          "3": {
+            "macro_f1": 0.9376622149984553,
+            "rows": 1440,
+            "occupied_as_empty": 4
+          },
+          "4": {
+            "macro_f1": 0.941477966359331,
+            "rows": 1440,
+            "occupied_as_empty": 66
+          },
+          "5": {
+            "macro_f1": 0.9798608683071507,
+            "rows": 1440,
+            "occupied_as_empty": 12
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 29,
+          "departure_events": 30,
+          "near_transition_rows": 377,
+          "near_transition_errors": 132,
+          "occupied_as_empty_near_transition": 66
+        },
+        "start": "2021-09-20",
+        "end_exclusive": "2021-09-25",
+        "training_rows": 11520
+      },
+      {
+        "macro_f1": 0.9079732375996152,
+        "classification_report": {
+          "0": {
+            "precision": 0.8983315954118873,
+            "recall": 0.9270917406510627,
+            "f1-score": 0.9124851052561896,
+            "support": 3717.0
+          },
+          "1": {
+            "precision": 0.9194411414982164,
+            "recall": 0.8880275624461671,
+            "f1-score": 0.9034613699430407,
+            "support": 3483.0
+          },
+          "accuracy": 0.9081944444444444,
+          "macro avg": {
+            "precision": 0.9088863684550519,
+            "recall": 0.9075596515486148,
+            "f1-score": 0.9079732375996152,
+            "support": 7200.0
+          },
+          "weighted avg": {
+            "precision": 0.9085433383311491,
+            "recall": 0.9081944444444444,
+            "f1-score": 0.9081198732984538,
+            "support": 7200.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            3446,
+            271
+          ],
+          [
+            390,
+            3093
+          ]
+        ],
+        "occupied_as_empty": 390,
+        "rows": 7200,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.8635105356647892,
+            "rows": 1440,
+            "occupied_as_empty": 78
+          },
+          "2": {
+            "macro_f1": 0.8563328165684572,
+            "rows": 1440,
+            "occupied_as_empty": 93
+          },
+          "3": {
+            "macro_f1": 0.9503732834965566,
+            "rows": 1440,
+            "occupied_as_empty": 20
+          },
+          "4": {
+            "macro_f1": 0.8583215267938995,
+            "rows": 1440,
+            "occupied_as_empty": 165
+          },
+          "5": {
+            "macro_f1": 0.9701364549869275,
+            "rows": 1440,
+            "occupied_as_empty": 34
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 54,
+          "departure_events": 54,
+          "near_transition_rows": 608,
+          "near_transition_errors": 211,
+          "occupied_as_empty_near_transition": 101
+        },
+        "start": "2021-09-27",
+        "end_exclusive": "2021-10-02",
+        "training_rows": 18720
+      },
+      {
+        "macro_f1": 0.8963852946653037,
+        "classification_report": {
+          "0": {
+            "precision": 0.916076845298281,
+            "recall": 0.949685534591195,
+            "f1-score": 0.932578486875965,
+            "support": 954.0
+          },
+          "1": {
+            "precision": 0.893569844789357,
+            "recall": 0.8292181069958847,
+            "f1-score": 0.8601921024546425,
+            "support": 486.0
+          },
+          "accuracy": 0.9090277777777778,
+          "macro avg": {
+            "precision": 0.904823345043819,
+            "recall": 0.8894518207935398,
+            "f1-score": 0.8963852946653037,
+            "support": 1440.0
+          },
+          "weighted avg": {
+            "precision": 0.9084807326265191,
+            "recall": 0.9090277777777778,
+            "f1-score": 0.9081480821337686,
+            "support": 1440.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            906,
+            48
+          ],
+          [
+            83,
+            403
+          ]
+        ],
+        "occupied_as_empty": 83,
+        "rows": 1440,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.8160919540229885,
+            "rows": 288,
+            "occupied_as_empty": 12
+          },
+          "2": {
+            "macro_f1": 0.46731809457337287,
+            "rows": 288,
+            "occupied_as_empty": 53
+          },
+          "3": {
+            "macro_f1": 0.9352226720647774,
+            "rows": 288,
+            "occupied_as_empty": 18
+          },
+          "4": {
+            "macro_f1": 0.9815154743719754,
+            "rows": 288,
+            "occupied_as_empty": 0
+          },
+          "5": {
+            "macro_f1": 0.8670243963311911,
+            "rows": 288,
+            "occupied_as_empty": 0
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 7,
+          "departure_events": 7,
+          "near_transition_rows": 89,
+          "near_transition_errors": 36,
+          "occupied_as_empty_near_transition": 18
+        },
+        "start": "2021-12-09",
+        "end_exclusive": "2021-12-10",
+        "training_rows": 36288
+      }
+    ],
+    "B3-extra": [
+      {
+        "macro_f1": 0.9269031852663365,
+        "classification_report": {
+          "0": {
+            "precision": 0.9382960035133948,
+            "recall": 0.9529438001784122,
+            "f1-score": 0.9455631776941801,
+            "support": 4484.0
+          },
+          "1": {
+            "precision": 0.9202569916855631,
+            "recall": 0.896539027982327,
+            "f1-score": 0.9082431928384931,
+            "support": 2716.0
+          },
+          "accuracy": 0.9316666666666666,
+          "macro avg": {
+            "precision": 0.929276497599479,
+            "recall": 0.9247414140803696,
+            "f1-score": 0.9269031852663365,
+            "support": 7200.0
+          },
+          "weighted avg": {
+            "precision": 0.9314912873850072,
+            "recall": 0.9316666666666666,
+            "f1-score": 0.9314852500736182,
+            "support": 7200.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            4273,
+            211
+          ],
+          [
+            281,
+            2435
+          ]
+        ],
+        "occupied_as_empty": 281,
+        "rows": 7200,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.746499020701574,
+            "rows": 1440,
+            "occupied_as_empty": 87
+          },
+          "2": {
+            "macro_f1": 0.8812371134020619,
+            "rows": 1440,
+            "occupied_as_empty": 76
+          },
+          "3": {
+            "macro_f1": 0.9362706530291109,
+            "rows": 1440,
+            "occupied_as_empty": 4
+          },
+          "4": {
+            "macro_f1": 0.942314990512334,
+            "rows": 1440,
+            "occupied_as_empty": 67
+          },
+          "5": {
+            "macro_f1": 0.9583100918529042,
+            "rows": 1440,
+            "occupied_as_empty": 47
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 29,
+          "departure_events": 30,
+          "near_transition_rows": 377,
+          "near_transition_errors": 129,
+          "occupied_as_empty_near_transition": 71
+        },
+        "start": "2021-09-20",
+        "end_exclusive": "2021-09-25",
+        "training_rows": 11520
+      },
+      {
+        "macro_f1": 0.9115810858905409,
+        "classification_report": {
+          "0": {
+            "precision": 0.9155651470191529,
+            "recall": 0.9131019639494216,
+            "f1-score": 0.9143318965517241,
+            "support": 3717.0
+          },
+          "1": {
+            "precision": 0.9075293444030919,
+            "recall": 0.9101349411426931,
+            "f1-score": 0.9088302752293578,
+            "support": 3483.0
+          },
+          "accuracy": 0.9116666666666666,
+          "macro avg": {
+            "precision": 0.9115472457111224,
+            "recall": 0.9116184525460573,
+            "f1-score": 0.9115810858905409,
+            "support": 7200.0
+          },
+          "weighted avg": {
+            "precision": 0.9116778275036334,
+            "recall": 0.9116666666666666,
+            "f1-score": 0.9116704872370295,
+            "support": 7200.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            3394,
+            323
+          ],
+          [
+            313,
+            3170
+          ]
+        ],
+        "occupied_as_empty": 313,
+        "rows": 7200,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.9017248203975594,
+            "rows": 1440,
+            "occupied_as_empty": 33
+          },
+          "2": {
+            "macro_f1": 0.8518481727586538,
+            "rows": 1440,
+            "occupied_as_empty": 70
+          },
+          "3": {
+            "macro_f1": 0.9456304014710389,
+            "rows": 1440,
+            "occupied_as_empty": 13
+          },
+          "4": {
+            "macro_f1": 0.8396164021164021,
+            "rows": 1440,
+            "occupied_as_empty": 183
+          },
+          "5": {
+            "macro_f1": 0.9812489058244622,
+            "rows": 1440,
+            "occupied_as_empty": 14
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 54,
+          "departure_events": 54,
+          "near_transition_rows": 608,
+          "near_transition_errors": 228,
+          "occupied_as_empty_near_transition": 84
+        },
+        "start": "2021-09-27",
+        "end_exclusive": "2021-10-02",
+        "training_rows": 18720
+      },
+      {
+        "macro_f1": 0.9050236692588953,
+        "classification_report": {
+          "0": {
+            "precision": 0.9154228855721394,
+            "recall": 0.9643605870020965,
+            "f1-score": 0.9392547217968351,
+            "support": 954.0
+          },
+          "1": {
+            "precision": 0.9218390804597701,
+            "recall": 0.8251028806584362,
+            "f1-score": 0.8707926167209555,
+            "support": 486.0
+          },
+          "accuracy": 0.9173611111111111,
+          "macro avg": {
+            "precision": 0.9186309830159547,
+            "recall": 0.8947317338302663,
+            "f1-score": 0.9050236692588953,
+            "support": 1440.0
+          },
+          "weighted avg": {
+            "precision": 0.9175883513467148,
+            "recall": 0.9173611111111111,
+            "f1-score": 0.9161487613337258,
+            "support": 1440.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            920,
+            34
+          ],
+          [
+            85,
+            401
+          ]
+        ],
+        "occupied_as_empty": 85,
+        "rows": 1440,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.6147672552166934,
+            "rows": 288,
+            "occupied_as_empty": 24
+          },
+          "2": {
+            "macro_f1": 0.4482758620689655,
+            "rows": 288,
+            "occupied_as_empty": 54
+          },
+          "3": {
+            "macro_f1": 0.9575950920245399,
+            "rows": 288,
+            "occupied_as_empty": 7
+          },
+          "4": {
+            "macro_f1": 0.9852390958946236,
+            "rows": 288,
+            "occupied_as_empty": 0
+          },
+          "5": {
+            "macro_f1": 0.9297588026135066,
+            "rows": 288,
+            "occupied_as_empty": 0
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 7,
+          "departure_events": 7,
+          "near_transition_rows": 89,
+          "near_transition_errors": 37,
+          "occupied_as_empty_near_transition": 16
+        },
+        "start": "2021-12-09",
+        "end_exclusive": "2021-12-10",
+        "training_rows": 36288
+      }
+    ],
+    "Ablation-no-light": [
+      {
+        "macro_f1": 0.9210545658473239,
+        "classification_report": {
+          "0": {
+            "precision": 0.937735430977177,
+            "recall": 0.943800178412132,
+            "f1-score": 0.9407580304545959,
+            "support": 4484.0
+          },
+          "1": {
+            "precision": 0.9062151097878675,
+            "recall": 0.896539027982327,
+            "f1-score": 0.9013511012400518,
+            "support": 2716.0
+          },
+          "accuracy": 0.9259722222222222,
+          "macro avg": {
+            "precision": 0.9219752703825222,
+            "recall": 0.9201696031972295,
+            "f1-score": 0.9210545658473239,
+            "support": 7200.0
+          },
+          "weighted avg": {
+            "precision": 0.9258452653729874,
+            "recall": 0.9259722222222222,
+            "f1-score": 0.9258928610453319,
+            "support": 7200.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            4232,
+            252
+          ],
+          [
+            281,
+            2435
+          ]
+        ],
+        "occupied_as_empty": 281,
+        "rows": 7200,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.7128919860627178,
+            "rows": 1440,
+            "occupied_as_empty": 93
+          },
+          "2": {
+            "macro_f1": 0.8471725538149182,
+            "rows": 1440,
+            "occupied_as_empty": 93
+          },
+          "3": {
+            "macro_f1": 0.9334900431607167,
+            "rows": 1440,
+            "occupied_as_empty": 4
+          },
+          "4": {
+            "macro_f1": 0.9406914264472306,
+            "rows": 1440,
+            "occupied_as_empty": 66
+          },
+          "5": {
+            "macro_f1": 0.9722208825657102,
+            "rows": 1440,
+            "occupied_as_empty": 25
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 29,
+          "departure_events": 30,
+          "near_transition_rows": 377,
+          "near_transition_errors": 138,
+          "occupied_as_empty_near_transition": 71
+        },
+        "start": "2021-09-20",
+        "end_exclusive": "2021-09-25",
+        "training_rows": 11520
+      },
+      {
+        "macro_f1": 0.8968191721132898,
+        "classification_report": {
+          "0": {
+            "precision": 0.878464276633613,
+            "recall": 0.929513048157116,
+            "f1-score": 0.9032679738562092,
+            "support": 3717.0
+          },
+          "1": {
+            "precision": 0.9198041016222834,
+            "recall": 0.8627619867929945,
+            "f1-score": 0.8903703703703704,
+            "support": 3483.0
+          },
+          "accuracy": 0.8972222222222223,
+          "macro avg": {
+            "precision": 0.8991341891279483,
+            "recall": 0.8961375174750552,
+            "f1-score": 0.8968191721132898,
+            "support": 7200.0
+          },
+          "weighted avg": {
+            "precision": 0.8984624169718823,
+            "recall": 0.8972222222222223,
+            "f1-score": 0.8970287581699345,
+            "support": 7200.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            3455,
+            262
+          ],
+          [
+            478,
+            3005
+          ]
+        ],
+        "occupied_as_empty": 478,
+        "rows": 7200,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.827698766727893,
+            "rows": 1440,
+            "occupied_as_empty": 130
+          },
+          "2": {
+            "macro_f1": 0.849748328450154,
+            "rows": 1440,
+            "occupied_as_empty": 108
+          },
+          "3": {
+            "macro_f1": 0.9519765532583555,
+            "rows": 1440,
+            "occupied_as_empty": 9
+          },
+          "4": {
+            "macro_f1": 0.8480023487190195,
+            "rows": 1440,
+            "occupied_as_empty": 174
+          },
+          "5": {
+            "macro_f1": 0.9576045202539288,
+            "rows": 1440,
+            "occupied_as_empty": 57
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 54,
+          "departure_events": 54,
+          "near_transition_rows": 608,
+          "near_transition_errors": 226,
+          "occupied_as_empty_near_transition": 119
+        },
+        "start": "2021-09-27",
+        "end_exclusive": "2021-10-02",
+        "training_rows": 18720
+      },
+      {
+        "macro_f1": 0.8954462241421453,
+        "classification_report": {
+          "0": {
+            "precision": 0.909452736318408,
+            "recall": 0.9580712788259959,
+            "f1-score": 0.933129147524247,
+            "support": 954.0
+          },
+          "1": {
+            "precision": 0.9080459770114943,
+            "recall": 0.8127572016460906,
+            "f1-score": 0.8577633007600435,
+            "support": 486.0
+          },
+          "accuracy": 0.9090277777777778,
+          "macro avg": {
+            "precision": 0.9087493566649512,
+            "recall": 0.8854142402360432,
+            "f1-score": 0.8954462241421453,
+            "support": 1440.0
+          },
+          "weighted avg": {
+            "precision": 0.9089779550523247,
+            "recall": 0.9090277777777778,
+            "f1-score": 0.9076931742413282,
+            "support": 1440.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            914,
+            40
+          ],
+          [
+            91,
+            395
+          ]
+        ],
+        "occupied_as_empty": 91,
+        "rows": 1440,
+        "per_room": {
+          "1": {
+            "macro_f1": 0.4725274725274725,
+            "rows": 288,
+            "occupied_as_empty": 30
+          },
+          "2": {
+            "macro_f1": 0.4482758620689655,
+            "rows": 288,
+            "occupied_as_empty": 54
+          },
+          "3": {
+            "macro_f1": 0.9751402675873975,
+            "rows": 288,
+            "occupied_as_empty": 7
+          },
+          "4": {
+            "macro_f1": 0.9852390958946236,
+            "rows": 288,
+            "occupied_as_empty": 0
+          },
+          "5": {
+            "macro_f1": 0.8704453441295547,
+            "rows": 288,
+            "occupied_as_empty": 0
+          }
+        },
+        "transition_diagnostics": {
+          "arrival_events": 7,
+          "departure_events": 7,
+          "near_transition_rows": 89,
+          "near_transition_errors": 32,
+          "occupied_as_empty_near_transition": 19
+        },
+        "start": "2021-12-09",
+        "end_exclusive": "2021-12-10",
+        "training_rows": 36288
+      }
+    ]
+  },
+  "mean_macro_f1": {
+    "B0-majority": 0.3742490248430575,
+    "B0-RF": 0.8691416141671157,
+    "B1-current": 0.9169045515695693,
+    "B2-temporal": 0.9128819208201134,
+    "B3-extra": 0.9145026468052576,
+    "Ablation-no-light": 0.9044399873675862
+  },
+  "fold_range": {
+    "B0-majority": [
+      0.34047815333882936,
+      0.39849624060150374
+    ],
+    "B0-RF": [
+      0.853445860764813,
+      0.8833128746651551
+    ],
+    "B1-current": [
+      0.8998156067614712,
+      0.9341758698723511
+    ],
+    "B2-temporal": [
+      0.8963852946653037,
+      0.9342872301954215
+    ],
+    "B3-extra": [
+      0.9050236692588953,
+      0.9269031852663365
+    ],
+    "Ablation-no-light": [
+      0.8954462241421453,
+      0.9210545658473239
+    ]
+  },
+  "selection": "B1-current",
+  "threshold_scores": {
+    "0.35": 0.9160421170930692,
+    "0.4": 0.9193291796096457,
+    "0.45": 0.9187540946367942,
+    "0.5": 0.9173990202481385,
+    "0.55": 0.9160523904469645,
+    "0.6": 0.9126329025221659,
+    "0.65": 0.9110892940578188
+  },
+  "selected_threshold": 0.5,
+  "final": {
+    "macro_f1": 0.9061784400046826,
+    "classification_report": {
+      "0": {
+        "precision": 0.9886877828054299,
+        "recall": 0.8855116514690983,
+        "f1-score": 0.93425975414217,
+        "support": 987.0
+      },
+      "1": {
+        "precision": 0.7967625899280576,
+        "recall": 0.977924944812362,
+        "f1-score": 0.8780971258671952,
+        "support": 453.0
+      },
+      "accuracy": 0.9145833333333333,
+      "macro avg": {
+        "precision": 0.8927251863667438,
+        "recall": 0.9317182981407302,
+        "f1-score": 0.9061784400046826,
+        "support": 1440.0
+      },
+      "weighted avg": {
+        "precision": 0.9283113158794232,
+        "recall": 0.9145833333333333,
+        "f1-score": 0.9165919273306675,
+        "support": 1440.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        874,
+        113
+      ],
+      [
+        10,
+        443
+      ]
+    ],
+    "occupied_as_empty": 10,
+    "rows": 1440,
+    "per_room": {
+      "1": {
+        "macro_f1": 0.8910924369747899,
+        "rows": 288,
+        "occupied_as_empty": 5
+      },
+      "2": {
+        "macro_f1": 0.8544131028207461,
+        "rows": 288,
+        "occupied_as_empty": 0
+      },
+      "3": {
+        "macro_f1": 0.7783397471137987,
+        "rows": 288,
+        "occupied_as_empty": 0
+      },
+      "4": {
+        "macro_f1": 0.9850715322413436,
+        "rows": 288,
+        "occupied_as_empty": 0
+      },
+      "5": {
+        "macro_f1": 0.9482408239441488,
+        "rows": 288,
+        "occupied_as_empty": 5
+      }
+    },
+    "transition_diagnostics": {
+      "arrival_events": 11,
+      "departure_events": 11,
+      "near_transition_rows": 125,
+      "near_transition_errors": 41,
+      "occupied_as_empty_near_transition": 6
+    }
+  },
+  "final_rf": {
+    "macro_f1": 0.7656088645958914,
+    "classification_report": {
+      "0": {
+        "precision": 0.8788888888888889,
+        "recall": 0.8014184397163121,
+        "f1-score": 0.8383677795442501,
+        "support": 987.0
+      },
+      "1": {
+        "precision": 0.6370370370370371,
+        "recall": 0.7593818984547461,
+        "f1-score": 0.6928499496475328,
+        "support": 453.0
+      },
+      "accuracy": 0.7881944444444444,
+      "macro avg": {
+        "precision": 0.757962962962963,
+        "recall": 0.7804001690855291,
+        "f1-score": 0.7656088645958914,
+        "support": 1440.0
+      },
+      "weighted avg": {
+        "precision": 0.8028063271604938,
+        "recall": 0.7881944444444444,
+        "f1-score": 0.7925902955559079,
+        "support": 1440.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        791,
+        196
+      ],
+      [
+        109,
+        344
+      ]
+    ],
+    "occupied_as_empty": 109,
+    "rows": 1440,
+    "per_room": {
+      "1": {
+        "macro_f1": 0.3614190687361419,
+        "rows": 288,
+        "occupied_as_empty": 46
+      },
+      "2": {
+        "macro_f1": 0.6908310179338217,
+        "rows": 288,
+        "occupied_as_empty": 0
+      },
+      "3": {
+        "macro_f1": 0.8959054061031652,
+        "rows": 288,
+        "occupied_as_empty": 3
+      },
+      "4": {
+        "macro_f1": 0.9226638023630505,
+        "rows": 288,
+        "occupied_as_empty": 0
+      },
+      "5": {
+        "macro_f1": 0.6749206349206349,
+        "rows": 288,
+        "occupied_as_empty": 60
+      }
+    },
+    "transition_diagnostics": {
+      "arrival_events": 11,
+      "departure_events": 11,
+      "near_transition_rows": 125,
+      "near_transition_errors": 55,
+      "occupied_as_empty_near_transition": 38
+    }
+  },
+  "benchmark": {
+    "public_leaderboard_macro_f1": 0.8827,
+    "comparable": false,
+    "reason": "Different/undisclosed leaderboard subset; no hidden-test labels used or official score obtained."
+  },
+  "failure_investigation": [
+    {
+      "fold": "2021-09-20",
+      "empty_as_occupied": 675,
+      "median_co2_empty_miss": 433.5,
+      "median_co2_correct_empty": 439.0,
+      "hypothesis": "Test past CO2 trends plus sound and Wi-Fi history to separate residual CO2 from occupancy; do not assume causality."
+    },
+    {
+      "fold": "2021-09-27",
+      "empty_as_occupied": 354,
+      "median_co2_empty_miss": 460.41667175,
+      "median_co2_correct_empty": 445.1666565,
+      "hypothesis": "Test past CO2 trends plus sound and Wi-Fi history to separate residual CO2 from occupancy; do not assume causality."
+    },
+    {
+      "fold": "2021-12-09",
+      "empty_as_occupied": 79,
+      "median_co2_empty_miss": 423.90000915527344,
+      "median_co2_correct_empty": 432.0,
+      "hypothesis": "Test past CO2 trends plus sound and Wi-Fi history to separate residual CO2 from occupancy; do not assume causality."
+    }
+  ],
+  "policy_validation_trials": [
+    {
+      "settings": {
+        "vacancy_minutes": 0,
+        "confidence": 0.5,
+        "load_minutes": 0
+      },
+      "incidents": 555,
+      "estimated_excess_kwh": 157.9959545091953,
+      "occupied_action_intervals": 451
+    },
+    {
+      "settings": {
+        "vacancy_minutes": 0,
+        "confidence": 0.8,
+        "load_minutes": 0
+      },
+      "incidents": 495,
+      "estimated_excess_kwh": 119.39180015217703,
+      "occupied_action_intervals": 229
+    },
+    {
+      "settings": {
+        "vacancy_minutes": 0,
+        "confidence": 0.9,
+        "load_minutes": 0
+      },
+      "incidents": 459,
+      "estimated_excess_kwh": 103.8041536998656,
+      "occupied_action_intervals": 142
+    },
+    {
+      "settings": {
+        "vacancy_minutes": 0,
+        "confidence": 0.95,
+        "load_minutes": 0
+      },
+      "incidents": 428,
+      "estimated_excess_kwh": 92.00033629991111,
+      "occupied_action_intervals": 99
+    },
+    {
+      "settings": {
+        "vacancy_minutes": 10,
+        "confidence": 0.5,
+        "load_minutes": 10
+      },
+      "incidents": 221,
+      "estimated_excess_kwh": 74.13558331402663,
+      "occupied_action_intervals": 286
+    },
+    {
+      "settings": {
+        "vacancy_minutes": 10,
+        "confidence": 0.8,
+        "load_minutes": 10
+      },
+      "incidents": 192,
+      "estimated_excess_kwh": 47.304986390339145,
+      "occupied_action_intervals": 121
+    },
+    {
+      "settings": {
+        "vacancy_minutes": 10,
+        "confidence": 0.9,
+        "load_minutes": 10
+      },
+      "incidents": 176,
+      "estimated_excess_kwh": 36.768178076111624,
+      "occupied_action_intervals": 63
+    },
+    {
+      "settings": {
+        "vacancy_minutes": 10,
+        "confidence": 0.95,
+        "load_minutes": 10
+      },
+      "incidents": 152,
+      "estimated_excess_kwh": 28.480177033277492,
+      "occupied_action_intervals": 35
+    },
+    {
+      "settings": {
+        "vacancy_minutes": 15,
+        "confidence": 0.5,
+        "load_minutes": 10
+      },
+      "incidents": 206,
+      "estimated_excess_kwh": 68.1511239569084,
+      "occupied_action_intervals": 241
+    },
+    {
+      "settings": {
+        "vacancy_minutes": 15,
+        "confidence": 0.8,
+        "load_minutes": 10
+      },
+      "incidents": 182,
+      "estimated_excess_kwh": 44.19534174749624,
+      "occupied_action_intervals": 101
+    },
+    {
+      "settings": {
+        "vacancy_minutes": 15,
+        "confidence": 0.9,
+        "load_minutes": 10
+      },
+      "incidents": 158,
+      "estimated_excess_kwh": 34.64268336183689,
+      "occupied_action_intervals": 53
+    },
+    {
+      "settings": {
+        "vacancy_minutes": 15,
+        "confidence": 0.95,
+        "load_minutes": 10
+      },
+      "incidents": 138,
+      "estimated_excess_kwh": 27.26733233329147,
+      "occupied_action_intervals": 31
+    },
+    {
+      "settings": {
+        "vacancy_minutes": 30,
+        "confidence": 0.5,
+        "load_minutes": 10
+      },
+      "incidents": 177,
+      "estimated_excess_kwh": 55.8297329236305,
+      "occupied_action_intervals": 164
+    },
+    {
+      "settings": {
+        "vacancy_minutes": 30,
+        "confidence": 0.8,
+        "load_minutes": 10
+      },
+      "incidents": 152,
+      "estimated_excess_kwh": 37.83904059037441,
+      "occupied_action_intervals": 64
+    },
+    {
+      "settings": {
+        "vacancy_minutes": 30,
+        "confidence": 0.9,
+        "load_minutes": 10
+      },
+      "incidents": 136,
+      "estimated_excess_kwh": 30.3555337046998,
+      "occupied_action_intervals": 35
+    },
+    {
+      "settings": {
+        "vacancy_minutes": 30,
+        "confidence": 0.95,
+        "load_minutes": 10
+      },
+      "incidents": 125,
+      "estimated_excess_kwh": 23.69608463330186,
+      "occupied_action_intervals": 21
+    }
+  ],
+  "selected_policy": {
+    "settings": {
+      "vacancy_minutes": 30,
+      "confidence": 0.95,
+      "load_minutes": 10
+    },
+    "incidents": 125,
+    "estimated_excess_kwh": 23.69608463330186,
+    "occupied_action_intervals": 21
+  },
+  "limitations": [
+    "Only one common labeled December day remains for final evaluation; cannot establish late-December hidden-test performance.",
+    "Time/room effects may shift; no observed intervention savings."
+  ]
+}

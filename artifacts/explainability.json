@@ -1,0 +1,521 @@
+{
+  "model_version": "heldout-bcd5fe2b6105",
+  "method": "Permutation importance (macro-F1, n_repeats=5) on held-out 2021-12-10; local explanations via single-feature reference-median perturbation on the trained pipeline.",
+  "caveat": "Feature importance and perturbation deltas measure model sensitivity, not causal proof.",
+  "global_importance": [
+    {
+      "feature": "lighting_energy",
+      "group": "Electrical Circuits",
+      "importance_mean": 0.06594612344333037,
+      "importance_std": 0.0021234254202304463
+    },
+    {
+      "feature": "sound_pressure_level",
+      "group": "Acoustic & Wi-Fi",
+      "importance_mean": 0.06019848268297941,
+      "importance_std": 0.0030520959335069513
+    },
+    {
+      "feature": "hour",
+      "group": "Time & Calendar",
+      "importance_mean": 0.0466782672160029,
+      "importance_std": 0.004583722775224856
+    },
+    {
+      "feature": "supply_air_temperature",
+      "group": "HVAC & Airflow",
+      "importance_mean": 0.024266338805273447,
+      "importance_std": 0.0032691863680617324
+    },
+    {
+      "feature": "ahu_fan_energy",
+      "group": "HVAC & Airflow",
+      "importance_mean": 0.02144822922534062,
+      "importance_std": 0.0015661736678184404
+    },
+    {
+      "feature": "hour_sin",
+      "group": "Time & Calendar",
+      "importance_mean": 0.01813562851537003,
+      "importance_std": 0.0038705878650329433
+    },
+    {
+      "feature": "temp_setpoint",
+      "group": "HVAC & Airflow",
+      "importance_mean": 0.01765353886580361,
+      "importance_std": 0.002338914750275126
+    },
+    {
+      "feature": "indoor_co2",
+      "group": "Environment & Light",
+      "importance_mean": 0.013047270793738398,
+      "importance_std": 0.0019432207004476175
+    },
+    {
+      "feature": "hour_cos",
+      "group": "Time & Calendar",
+      "importance_mean": 0.01242672339344213,
+      "importance_std": 0.002412497912160348
+    },
+    {
+      "feature": "damper_position",
+      "group": "HVAC & Airflow",
+      "importance_mean": 0.00910978105568816,
+      "importance_std": 0.0017071504110319632
+    },
+    {
+      "feature": "plug_load_energy",
+      "group": "Electrical Circuits",
+      "importance_mean": 0.007273311503229918,
+      "importance_std": 0.001983738387769519
+    },
+    {
+      "feature": "pm2_5",
+      "group": "Environment & Light",
+      "importance_mean": 0.005615442889292744,
+      "importance_std": 0.002289049506314103
+    },
+    {
+      "feature": "supply_air_humidity",
+      "group": "HVAC & Airflow",
+      "importance_mean": 0.0051204407708420165,
+      "importance_std": 0.0021541762270541253
+    },
+    {
+      "feature": "voc",
+      "group": "Environment & Light",
+      "importance_mean": 0.005116114093849267,
+      "importance_std": 0.0011547173321173887
+    },
+    {
+      "feature": "indoor_relative_humidity",
+      "group": "Environment & Light",
+      "importance_mean": 0.004277544294272096,
+      "importance_std": 0.0017354753512516918
+    }
+  ],
+  "sensor_groups": [
+    {
+      "group": "HVAC & Airflow",
+      "importance_sum": 0.09777135049154997
+    },
+    {
+      "group": "Time & Calendar",
+      "importance_sum": 0.07724061912481506
+    },
+    {
+      "group": "Electrical Circuits",
+      "importance_sum": 0.07510094869628892
+    },
+    {
+      "group": "Acoustic & Wi-Fi",
+      "importance_sum": 0.061430536188053324
+    },
+    {
+      "group": "Environment & Light",
+      "importance_sum": 0.03091045204257803
+    },
+    {
+      "group": "Outdoor Weather",
+      "importance_sum": 0.014793309611572193
+    },
+    {
+      "group": "Room Metadata",
+      "importance_sum": 0.0013871635792491732
+    }
+  ],
+  "per_room_importance": {
+    "1": [
+      {
+        "feature": "lighting_energy",
+        "group": "Electrical Circuits",
+        "importance_mean": 0.3014781373202773
+      },
+      {
+        "feature": "hour",
+        "group": "Time & Calendar",
+        "importance_mean": 0.06781095468851453
+      },
+      {
+        "feature": "supply_air_temperature",
+        "group": "HVAC & Airflow",
+        "importance_mean": 0.055047650325607565
+      },
+      {
+        "feature": "hour_cos",
+        "group": "Time & Calendar",
+        "importance_mean": 0.02600074584228107
+      },
+      {
+        "feature": "supply_air_pressure",
+        "group": "HVAC & Airflow",
+        "importance_mean": 0.02022690956588389
+      },
+      {
+        "feature": "temp_setpoint",
+        "group": "HVAC & Airflow",
+        "importance_mean": 0.018883979787636875
+      }
+    ],
+    "2": [
+      {
+        "feature": "lighting_energy",
+        "group": "Electrical Circuits",
+        "importance_mean": 0.2025712665716486
+      },
+      {
+        "feature": "temp_setpoint",
+        "group": "HVAC & Airflow",
+        "importance_mean": 0.06652072621561603
+      },
+      {
+        "feature": "hour",
+        "group": "Time & Calendar",
+        "importance_mean": 0.059438357034204616
+      },
+      {
+        "feature": "supply_air_temperature",
+        "group": "HVAC & Airflow",
+        "importance_mean": 0.056812239204712636
+      },
+      {
+        "feature": "sound_pressure_level",
+        "group": "Acoustic & Wi-Fi",
+        "importance_mean": 0.03429028578363991
+      },
+      {
+        "feature": "indoor_co2",
+        "group": "Environment & Light",
+        "importance_mean": 0.029132847195662913
+      }
+    ],
+    "3": [
+      {
+        "feature": "ahu_fan_energy",
+        "group": "HVAC & Airflow",
+        "importance_mean": 0.013889811774083749
+      },
+      {
+        "feature": "pm2_5",
+        "group": "Environment & Light",
+        "importance_mean": 0.007347876813222664
+      },
+      {
+        "feature": "outdoor_co2",
+        "group": "Outdoor Weather",
+        "importance_mean": 0.004007910021008243
+      },
+      {
+        "feature": "hour_cos",
+        "group": "Time & Calendar",
+        "importance_mean": 0.004007910021008243
+      },
+      {
+        "feature": "dry_bulb_temp",
+        "group": "Outdoor Weather",
+        "importance_mean": 0.004007806375766298
+      },
+      {
+        "feature": "cooling_coil_valve_command",
+        "group": "HVAC & Airflow",
+        "importance_mean": 0.004007751456162367
+      }
+    ],
+    "4": [
+      {
+        "feature": "hour_sin",
+        "group": "Time & Calendar",
+        "importance_mean": 0.033008133230226645
+      },
+      {
+        "feature": "hour",
+        "group": "Time & Calendar",
+        "importance_mean": 0.027878019065142423
+      },
+      {
+        "feature": "ahu_fan_energy",
+        "group": "HVAC & Airflow",
+        "importance_mean": 0.0022615131252385233
+      },
+      {
+        "feature": "ahu_fan_speed",
+        "group": "HVAC & Airflow",
+        "importance_mean": 0.0022615131252385233
+      },
+      {
+        "feature": "global_horizontal_solar_radiation",
+        "group": "Outdoor Weather",
+        "importance_mean": 0.0022615131252385233
+      },
+      {
+        "feature": "outdoor_relative_humidity",
+        "group": "Outdoor Weather",
+        "importance_mean": 0.0022615131252385233
+      }
+    ],
+    "5": [
+      {
+        "feature": "hour",
+        "group": "Time & Calendar",
+        "importance_mean": 0.16440643903623853
+      },
+      {
+        "feature": "lighting_energy",
+        "group": "Electrical Circuits",
+        "importance_mean": 0.062443927557785536
+      },
+      {
+        "feature": "hour_cos",
+        "group": "Time & Calendar",
+        "importance_mean": 0.060011310586281466
+      },
+      {
+        "feature": "plug_load_energy",
+        "group": "Electrical Circuits",
+        "importance_mean": 0.04748501106447387
+      },
+      {
+        "feature": "hour_sin",
+        "group": "Time & Calendar",
+        "importance_mean": 0.04696852390475299
+      },
+      {
+        "feature": "sound_pressure_level",
+        "group": "Acoustic & Wi-Fi",
+        "importance_mean": 0.042957127626404315
+      }
+    ]
+  },
+  "room_reference_medians": {
+    "1": {
+      "room_id": 1.0,
+      "floor_area_m2": 118.6,
+      "room_volume_m3": 486.2,
+      "seating_capacity": 40.0,
+      "voc": 20.0,
+      "sound_pressure_level": 48.43000030758789,
+      "indoor_relative_humidity": 77.39237213000001,
+      "air_temperature": 26.40850067,
+      "illuminance": 2.933333397,
+      "pm2_5": 4.400000095,
+      "indoor_co2": 431.5,
+      "wifi_connected_devices": 1.0,
+      "ceiling_fan_energy": 0.005697000000282,
+      "lighting_energy": 0.0113899999996647,
+      "plug_load_energy": 0.0398799999984476,
+      "chilled_water_energy": 0.0,
+      "fcu_fan_energy": 0.0209999999997307,
+      "ahu_fan_energy": null,
+      "temp_setpoint": 25.1,
+      "fcu_fan_speed": 30.24957,
+      "ahu_fan_speed": null,
+      "supply_air_flow": null,
+      "damper_position": null,
+      "cooling_coil_valve_position": null,
+      "cooling_coil_valve_command": null,
+      "offcoil_air_temp": null,
+      "offcoil_temp_setpoint": null,
+      "pressure_across_filter": null,
+      "supply_air_humidity": null,
+      "supply_air_pressure": 16.9647,
+      "supply_air_temperature": 25.12734,
+      "barometric_pressure": 1003.099976,
+      "dry_bulb_temp": 27.70000076,
+      "global_horizontal_solar_radiation": 1.9998251795000002,
+      "wind_direction": 139.96773530000002,
+      "wind_speed": 1.2271370295000001,
+      "outdoor_co2": 470.70909115,
+      "rainfall_raw": 19.01354408,
+      "outdoor_relative_humidity": 87.19511413500001,
+      "hour": 11.958333333333332,
+      "weekday": 2.0,
+      "hour_sin": 6.123233995736766e-17,
+      "hour_cos": -6.123233995736765e-17,
+      "fresh_segment": 0.0
+    },
+    "2": {
+      "room_id": 2.0,
+      "floor_area_m2": 53.7,
+      "room_volume_m3": 220.2,
+      "seating_capacity": 40.0,
+      "voc": 20.0,
+      "sound_pressure_level": 55.99333191,
+      "indoor_relative_humidity": 71.46700287,
+      "air_temperature": 25.058261870000003,
+      "illuminance": 0.0,
+      "pm2_5": 2.428571463,
+      "indoor_co2": 439.0333252,
+      "wifi_connected_devices": 1.0,
+      "ceiling_fan_energy": 0.00235407142861275,
+      "lighting_energy": 0.0048829999996087,
+      "plug_load_energy": 0.0170899999993707,
+      "chilled_water_energy": 0.0,
+      "fcu_fan_energy": 0.0043940000000475,
+      "ahu_fan_energy": null,
+      "temp_setpoint": 25.0,
+      "fcu_fan_speed": 27.16849709,
+      "ahu_fan_speed": null,
+      "supply_air_flow": null,
+      "damper_position": null,
+      "cooling_coil_valve_position": null,
+      "cooling_coil_valve_command": null,
+      "offcoil_air_temp": null,
+      "offcoil_temp_setpoint": null,
+      "pressure_across_filter": null,
+      "supply_air_humidity": null,
+      "supply_air_pressure": 0.209143847,
+      "supply_air_temperature": 24.56870079,
+      "barometric_pressure": 1003.099976,
+      "dry_bulb_temp": 27.70000076,
+      "global_horizontal_solar_radiation": 2.0,
+      "wind_direction": 140.50312805,
+      "wind_speed": 1.2261148095,
+      "outdoor_co2": 470.69445800000005,
+      "rainfall_raw": 19.01354408,
+      "outdoor_relative_humidity": 87.19668579,
+      "hour": 11.958333333333332,
+      "weekday": 2.0,
+      "hour_sin": 6.123233995736766e-17,
+      "hour_cos": -6.123233995736765e-17,
+      "fresh_segment": 0.0
+    },
+    "3": {
+      "room_id": 3.0,
+      "floor_area_m2": 98.4,
+      "room_volume_m3": 413.2,
+      "seating_capacity": 15.0,
+      "voc": 20.0,
+      "sound_pressure_level": 55.71666718,
+      "indoor_relative_humidity": 60.38216591,
+      "air_temperature": 27.544833185,
+      "illuminance": 43.348690035,
+      "pm2_5": 2.5,
+      "indoor_co2": 478.4833374,
+      "wifi_connected_devices": 1.0,
+      "ceiling_fan_energy": 0.002929999999651,
+      "lighting_energy": 0.0010986999998294,
+      "plug_load_energy": 0.0478510000011738,
+      "chilled_water_energy": 0.0,
+      "fcu_fan_energy": null,
+      "ahu_fan_energy": 0.0156300000016926,
+      "temp_setpoint": 25.0,
+      "fcu_fan_speed": null,
+      "ahu_fan_speed": 0.0,
+      "supply_air_flow": 0.0,
+      "damper_position": 100.0,
+      "cooling_coil_valve_position": 1.68169558,
+      "cooling_coil_valve_command": 0.0,
+      "offcoil_air_temp": 23.50047874,
+      "offcoil_temp_setpoint": 16.5,
+      "pressure_across_filter": 0.0,
+      "supply_air_humidity": 93.17624664,
+      "supply_air_pressure": 0.083656311,
+      "supply_air_temperature": 24.56977272,
+      "barometric_pressure": 1003.099976,
+      "dry_bulb_temp": 27.70000076,
+      "global_horizontal_solar_radiation": 1.9998251795000002,
+      "wind_direction": 140.08306125000001,
+      "wind_speed": 1.225139081,
+      "outdoor_co2": 470.70909115,
+      "rainfall_raw": 19.01354408,
+      "outdoor_relative_humidity": 87.19511413500001,
+      "hour": 11.958333333333332,
+      "weekday": 2.0,
+      "hour_sin": 6.123233995736766e-17,
+      "hour_cos": -6.123233995736765e-17,
+      "fresh_segment": 0.0
+    },
+    "4": {
+      "room_id": 4.0,
+      "floor_area_m2": 141.9,
+      "room_volume_m3": 581.7,
+      "seating_capacity": 25.0,
+      "voc": 23.86666679382324,
+      "sound_pressure_level": 62.21034622,
+      "indoor_relative_humidity": 74.06356430053711,
+      "air_temperature": 27.40900039672852,
+      "illuminance": 121.4075012,
+      "pm2_5": 2.666666746,
+      "indoor_co2": 476.6333313,
+      "wifi_connected_devices": 2.0,
+      "ceiling_fan_energy": 0.0,
+      "lighting_energy": 0.0,
+      "plug_load_energy": 0.0800799999997252,
+      "chilled_water_energy": 0.0,
+      "fcu_fan_energy": null,
+      "ahu_fan_energy": 0.0253899999988789,
+      "temp_setpoint": 26.5,
+      "fcu_fan_speed": null,
+      "ahu_fan_speed": 0.03365583,
+      "supply_air_flow": 64.7224617,
+      "damper_position": 100.0,
+      "cooling_coil_valve_position": 7.824980259,
+      "cooling_coil_valve_command": 0.0,
+      "offcoil_air_temp": 23.66281891,
+      "offcoil_temp_setpoint": 17.0,
+      "pressure_across_filter": 0.0,
+      "supply_air_humidity": 94.93178558,
+      "supply_air_pressure": 0.0,
+      "supply_air_temperature": 24.59741402,
+      "barometric_pressure": 1002.799988,
+      "dry_bulb_temp": 27.60000038,
+      "global_horizontal_solar_radiation": 1.997631371,
+      "wind_direction": 156.34051515,
+      "wind_speed": 0.9699371155000001,
+      "outdoor_co2": 470.89433284999996,
+      "rainfall_raw": 11.7786293,
+      "outdoor_relative_humidity": 88.30000305,
+      "hour": 11.958333333333332,
+      "weekday": 2.0,
+      "hour_sin": 6.123233995736766e-17,
+      "hour_cos": -6.123233995736765e-17,
+      "fresh_segment": 0.0
+    },
+    "5": {
+      "room_id": 5.0,
+      "floor_area_m2": 182.8,
+      "room_volume_m3": 1363.3,
+      "seating_capacity": 36.0,
+      "voc": 138.80000305175778,
+      "sound_pressure_level": 51.01071548230957,
+      "indoor_relative_humidity": 61.94499969482422,
+      "air_temperature": 28.08283329,
+      "illuminance": 168.59166719423825,
+      "pm2_5": 3.1666667461395264,
+      "indoor_co2": 457.1333313,
+      "wifi_connected_devices": 2.0,
+      "ceiling_fan_energy": 0.0025629999997818,
+      "lighting_energy": 0.0195310000008248,
+      "plug_load_energy": 0.0239260000007561,
+      "chilled_water_energy": 0.0,
+      "fcu_fan_energy": null,
+      "ahu_fan_energy": 0.0253899999988789,
+      "temp_setpoint": 26.0,
+      "fcu_fan_speed": null,
+      "ahu_fan_speed": 0.03365583,
+      "supply_air_flow": 174.78619385000002,
+      "damper_position": 75.879831635,
+      "cooling_coil_valve_position": 7.824980259,
+      "cooling_coil_valve_command": 0.0,
+      "offcoil_air_temp": 23.66281891,
+      "offcoil_temp_setpoint": 17.0,
+      "pressure_across_filter": 0.0,
+      "supply_air_humidity": 94.93178558,
+      "supply_air_pressure": 0.0,
+      "supply_air_temperature": 24.59741402,
+      "barometric_pressure": 1002.799988,
+      "dry_bulb_temp": 27.60000038,
+      "global_horizontal_solar_radiation": 1.997631371,
+      "wind_direction": 156.34051515,
+      "wind_speed": 0.9699371155000001,
+      "outdoor_co2": 470.89433284999996,
+      "rainfall_raw": 11.7786293,
+      "outdoor_relative_humidity": 88.30000305,
+      "hour": 11.958333333333332,
+      "weekday": 2.0,
+      "hour_sin": 6.123233995736766e-17,
+      "hour_cos": -6.123233995736765e-17,
+      "fresh_segment": 0.0
+    }
+  }
+}

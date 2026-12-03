@@ -1,0 +1,87 @@
+{
+  "1": {
+    "lighting_energy": {
+      "kwh_per_interval": 0.0097700000005716,
+      "observations": 1368,
+      "fallback": null
+    },
+    "ceiling_fan_energy": {
+      "kwh_per_interval": 0.0046800000000075,
+      "observations": 1368,
+      "fallback": null
+    },
+    "plug_load_energy": {
+      "kwh_per_interval": 0.0382499999996071,
+      "observations": 1368,
+      "fallback": null
+    }
+  },
+  "2": {
+    "lighting_energy": {
+      "kwh_per_interval": 0.0041860000001179,
+      "observations": 1368,
+      "fallback": null
+    },
+    "ceiling_fan_energy": {
+      "kwh_per_interval": 0.0020059999999375,
+      "observations": 1368,
+      "fallback": null
+    },
+    "plug_load_energy": {
+      "kwh_per_interval": 0.0163910000001124,
+      "observations": 1368,
+      "fallback": null
+    }
+  },
+  "3": {
+    "lighting_energy": {
+      "kwh_per_interval": 0.0010376000000178,
+      "observations": 1368,
+      "fallback": null
+    },
+    "ceiling_fan_energy": {
+      "kwh_per_interval": 0.002929999999651,
+      "observations": 1368,
+      "fallback": null
+    },
+    "plug_load_energy": {
+      "kwh_per_interval": 0.046875,
+      "observations": 1368,
+      "fallback": null
+    }
+  },
+  "4": {
+    "lighting_energy": {
+      "kwh_per_interval": 0.0,
+      "observations": 2147,
+      "fallback": null
+    },
+    "ceiling_fan_energy": {
+      "kwh_per_interval": 0.0,
+      "observations": 2147,
+      "fallback": null
+    },
+    "plug_load_energy": {
+      "kwh_per_interval": 0.0029300000005605,
+      "observations": 2147,
+      "fallback": null
+    }
+  },
+  "5": {
+    "lighting_energy": {
+      "kwh_per_interval": 0.0,
+      "observations": 2664,
+      "fallback": null
+    },
+    "ceiling_fan_energy": {
+      "kwh_per_interval": 0.0,
+      "observations": 2664,
+      "fallback": null
+    },
+    "plug_load_energy": {
+      "kwh_per_interval": 0.0166020000006028,
+      "observations": 2664,
+      "fallback": null
+    }
+  }
+}
